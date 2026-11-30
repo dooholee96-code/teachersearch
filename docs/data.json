@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T04:38+09:00",
+ "updated": "2026-11-30T13:03+09:00",
  "profile": "art",
  "title": "미술 티오",
  "icon": "🎨",
@@ -41,6 +41,40 @@
   "미술"
  ],
  "entries": [
+  {
+   "id": "site:081d26aeb2c8eb0a",
+   "kind": "unspecified",
+   "region": "전북",
+   "source": "군산교육지원청",
+   "title": "군산수송초 전일제강사 채용 공고",
+   "url": "https://office.jbedu.kr/jbgse/M01040301/view/6998669.do",
+   "seen": "2026-11-30",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
+  {
+   "id": "site:563aea2986e6a1f9",
+   "kind": "match",
+   "region": "전북",
+   "source": "정읍교육지원청",
+   "title": "2026. 정원내 기간제교원(동신초) 채용 2차 공고",
+   "url": "https://office.jbedu.kr/jbjue/M01070501/view/6999040.do",
+   "seen": "2026-11-30",
+   "deadline": "2026-12-02",
+   "deadline_source": "text",
+   "note": "첨부 「2026. 관내학교 기간제교원(동신초) 채용 2차 공고문.hwpx」에 미술",
+   "summary": {
+    "school": "하였고",
+    "kind": "공립",
+    "count": null,
+    "deadline": "2026-12-02",
+    "line": "하였고(공립) · ~12/02 접수"
+   },
+   "alive": true
+  },
   {
    "id": "site:8e22ad239a0efbae",
    "kind": "unspecified",
@@ -4226,7 +4260,7 @@
   "✅ 중등임용시험 게시판: 글 30건 읽음",
   "✅ 고시/공고: 글 30건 읽음",
   "✅ 교육청·교육지원청 누리집: 34곳 중 20곳 확인 (채용 메뉴 16곳)",
-  "✅ 사립 중·고 홈페이지: 238곳 중 237곳 확인 (채용 메뉴 15곳)"
+  "⏭ 사립 중·고 홈페이지: 오늘 이미 확인함"
  ],
  "fails": {
   "recruit": 0,

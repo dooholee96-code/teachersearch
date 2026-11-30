@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T04:42+09:00",
+ "updated": "2026-11-30T13:07+09:00",
  "profile": "records",
  "title": "기록연구사 티오",
  "icon": "📋",
@@ -41,6 +41,26 @@
   "기록관 "
  ],
  "entries": [
+  {
+   "id": "site:e7781745e9adcc9d",
+   "kind": "match",
+   "region": "대전",
+   "source": "대전광역시교육청",
+   "title": "30 26.11 채용공고 2026학년도 유성중학교 기간제 교육공무직원(조리실무사) 채용 공고 자세한 내용은 첨부파일을 확인하여 주시기 바랍니다.",
+   "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3368163&lev=0&s=dje&menuID=030202",
+   "seen": "2026-11-30",
+   "deadline": "2027-02-28",
+   "deadline_source": "text",
+   "note": "첨부 「2026학년도 기간제 교육공무직원(조리실무사) 채용 공고.hwpx」에 기록관리",
+   "summary": {
+    "school": "유성중학교",
+    "kind": "공립",
+    "count": null,
+    "deadline": "2027-02-28",
+    "line": "유성중학교(공립) · ~02/28 접수"
+   },
+   "alive": true
+  },
   {
    "id": "site:b31974152b5c6f10",
    "kind": "unspecified",
@@ -7111,20 +7131,6 @@
     "deadline": "2027-02-28",
     "line": "대전광역시교육청 · ~02/28 접수"
    },
-   "alive": false
-  },
-  {
-   "id": "site:e01ceeab798121ca",
-   "kind": "unspecified",
-   "region": "충남",
-   "source": "태안교육지원청",
-   "title": "2026학년도 교육공무직원(시설관리원) 대체인력 채용 공고.hwp 다운로드",
-   "url": "https://www.cntae.go.kr/board/dl.action/74dfc2e571b828949394a07ef5fc08ad/2026%ED%95%99%EB%85%84%EB%8F%84 %EA%B5%90%EC%9C%A1%EA%B3%B5%EB%AC%B4%EC%A7%81%EC%9B%90%28%EC%8B%9C%EC%84%A4%EA%B4%80%EB%A6%AC%EC%9B%90%29 %EB%8C%80%EC%B2%B4%EC%9D%B8%EB%A0%A5 %EC%B1%84%EC%9A%A9 %EA%B3%B5%EA%B3%A0.hwp?q=142bc42c2df6dd5fedc39fed3b28250440bd4e9062f4fdf4b53193c7b2f3adc6773bb519192077915f38f5bc6711704221ce17c45a0c002a8487fb2c6c59f07a",
-   "seen": "2026-10-17",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "확인할 글이 많아 열어 보지 못함 — 직접 확인",
-   "summary": {},
    "alive": false
   },
   {
