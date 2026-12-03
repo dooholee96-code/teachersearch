@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:04+09:00",
+ "updated": "2026-12-03T22:59+09:00",
  "profile": "art",
  "title": "미술 티오",
  "icon": "🎨",
@@ -41,6 +41,48 @@
   "미술"
  ],
  "entries": [
+  {
+   "id": "site:bd2c46e9ee5e7e8b",
+   "kind": "unspecified",
+   "region": "대전",
+   "source": "대전광역시교육청",
+   "title": "03 26.12 채용공고 한밭교육박물관 기간제 당직실무사 채용 공고 1. 접수기간: 2026. 12. 9.(수) 9:00 ~ 12. 11.(금) 17:00 ※ 접수 마감일(12. 11.) 17:00까지 접수장소 도착분에 한함",
+   "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3368798&lev=0&s=dje&menuID=030202",
+   "seen": "2026-12-03",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
+  {
+   "id": "site:d1e48055ef979979",
+   "kind": "unspecified",
+   "region": "대전",
+   "source": "대전광역시교육청",
+   "title": "03 26.12 채용공고 2027년 한밭교육박물관 교육프로그램 운영 강사 공개 모집 계획 공고 2027년 한밭교육박물관 교육프로그램 운영 강사 공개 모집 계획을 붙임과 같이 공고하니 많은 지원 바랍니다.",
+   "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3368671&lev=0&s=dje&menuID=030202",
+   "seen": "2026-12-03",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "글을 열지 못함(HTTP 409) — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
+  {
+   "id": "site:e3a3106e5cfea3d7",
+   "kind": "unspecified",
+   "region": "대전",
+   "source": "대전광역시교육청",
+   "title": "03 26.12 채용공고 2027년 한밭교육박물관 단시간 기간제근로자(주말개관업무보조원) 채용 공고 2027년 한밭교육박물관 단시간 기간제근로자(주말개관업무보조원) 채용 계획을 붙임과 같이 공고하니 많은 지원 바랍니다.",
+   "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3368667&lev=0&s=dje&menuID=030202",
+   "seen": "2026-12-03",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
   {
    "id": "site:1f3c703347cab1fc",
    "kind": "match",
@@ -4376,7 +4418,7 @@
   "✅ 중등임용시험 게시판: 글 30건 읽음",
   "✅ 고시/공고: 글 30건 읽음",
   "✅ 교육청·교육지원청 누리집: 34곳 중 20곳 확인 (채용 메뉴 16곳)",
-  "✅ 사립 중·고 홈페이지: 238곳 중 219곳 확인 (채용 메뉴 11곳)"
+  "⏭ 사립 중·고 홈페이지: 오늘 이미 확인함"
  ],
  "fails": {
   "recruit": 0,
