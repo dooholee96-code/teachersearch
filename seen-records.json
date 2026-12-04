@@ -907,6 +907,13 @@
    "1175672"
   ],
   "school": [
+   "ab87f495adfd11eb",
+   "c3d0ace7b62162f2",
+   "cc27451c55866369",
+   "bd496a30255af888",
+   "a7e999182b43a85f",
+   "ff9a8fc57fd8e60c",
+   "2a7e5452782bb45b",
    "3ba00e9242cdc832",
    "4a2c9a0e4261b4b9",
    "b206ddd20c76ee97",
@@ -2011,11 +2018,11 @@
   ]
  },
  "fails": {
-  "recruit": 0,
-  "preplan": 0,
-  "govexam": 0,
-  "pubexam": 0,
-  "gosi": 0,
+  "recruit": 1,
+  "preplan": 1,
+  "govexam": 1,
+  "pubexam": 1,
+  "gosi": 1,
   "office": 0
  },
  "schools_scanned": [
@@ -2075,7 +2082,6 @@
   "office:www.cnhsed.go.kr",
   "office:www.cnnse.go.kr",
   "office:www.cnsce.go.kr",
-  "office:www.cntae.go.kr",
   "office:www.djdbe.go.kr/home/main.do",
   "office:www.djdbe.go.kr/ssc/home/main.do",
   "office:www.dje.go.kr/main.do",
