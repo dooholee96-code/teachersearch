@@ -2018,11 +2018,11 @@
   ]
  },
  "fails": {
-  "recruit": 1,
-  "preplan": 1,
-  "govexam": 1,
-  "pubexam": 1,
-  "gosi": 1,
+  "recruit": 2,
+  "preplan": 2,
+  "govexam": 2,
+  "pubexam": 2,
+  "gosi": 2,
   "office": 0
  },
  "schools_scanned": [
@@ -2076,12 +2076,7 @@
   "office:office.jbedu.kr/jbsce",
   "office:office.jbedu.kr/jbwje",
   "office:office.jbedu.kr/jeonjuedu",
-  "office:www.cnbre.go.kr",
-  "office:www.cncae.go.kr",
   "office:www.cne.go.kr",
-  "office:www.cnhsed.go.kr",
-  "office:www.cnnse.go.kr",
-  "office:www.cnsce.go.kr",
   "office:www.djdbe.go.kr/home/main.do",
   "office:www.djdbe.go.kr/ssc/home/main.do",
   "office:www.dje.go.kr/main.do",
@@ -8723,5 +8718,6 @@
    "note": "글을 열지 못함(HTTP 404) — 직접 확인",
    "summary": {}
   }
- ]
+ ],
+ "last_error_alert": "2026-12-05T05:10:56.159057+09:00"
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:31+09:00",
+ "updated": "2026-12-05T05:10+09:00",
  "profile": "records",
  "title": "기록연구사 티오",
  "icon": "📋",
@@ -1046,66 +1046,6 @@
     "count": null,
     "deadline": "2027-02-28",
     "line": "대전광역시교육청 · ~02/28 접수"
-   },
-   "alive": true
-  },
-  {
-   "id": "site:f00f669e00c0f368",
-   "kind": "match",
-   "region": "충남",
-   "source": "천안교육지원청",
-   "title": "계약제 채용공고 교육공무직 행정실무원(월급제) 채용 공고 2026-11-03",
-   "url": "https://www.cncae.go.kr/main/board/view.do?baNo=2&boNo=63000885",
-   "seen": "2026-11-04",
-   "deadline": "2026-11-10",
-   "deadline_source": "text",
-   "note": "첨부 「북일고등학교 교육공무직(행정실무원)채용 공고.pdf」에 기록물 관리",
-   "summary": {
-    "school": "충청남도교육청",
-    "kind": "",
-    "count": null,
-    "deadline": "2026-11-10",
-    "line": "충청남도교육청 · ~11/10 접수"
-   },
-   "alive": true
-  },
-  {
-   "id": "site:96d200d40433743b",
-   "kind": "match",
-   "region": "충남",
-   "source": "천안교육지원청",
-   "title": "교육공무직 행정실무원(월급제) 채용 공고 N",
-   "url": "https://www.cncae.go.kr/main/board/view.do?boNo=63000885&baNo=2",
-   "seen": "2026-11-04",
-   "deadline": "2026-11-10",
-   "deadline_source": "text",
-   "note": "첨부 「북일고등학교 교육공무직(행정실무원)채용 공고.pdf」에 기록물 관리",
-   "summary": {
-    "school": "충청남도교육청",
-    "kind": "",
-    "count": null,
-    "deadline": "2026-11-10",
-    "line": "충청남도교육청 · ~11/10 접수"
-   },
-   "alive": true
-  },
-  {
-   "id": "site:49e7ba754fbbcc29",
-   "kind": "match",
-   "region": "충남",
-   "source": "예산교육지원청",
-   "title": "2026학년도 덕산고등학교 교육공무직원(조리실무사) 결원 대체인력 채용 공고",
-   "url": "https://www.cnyse.go.kr/board/read.action?q=ee5840b1000214badaae0e1e122554c6b4c04f899db4e0a2a7f47fb6dadb836b2f67dbc2e17bd80a1a07b2764a2adc849760fb02bed359d576bc5e3eaa182d78",
-   "seen": "2026-11-04",
-   "deadline": "2026-11-03",
-   "deadline_source": "text",
-   "note": "첨부파일 이름에 기록연구",
-   "summary": {
-    "school": "덕산고등학교",
-    "kind": "공립",
-    "count": null,
-    "deadline": "2026-11-03",
-    "line": "덕산고등학교(공립) · ~11/03 접수"
    },
    "alive": true
   },
@@ -3896,6 +3836,46 @@
    "alive": false
   },
   {
+   "id": "site:f00f669e00c0f368",
+   "kind": "match",
+   "region": "충남",
+   "source": "천안교육지원청",
+   "title": "계약제 채용공고 교육공무직 행정실무원(월급제) 채용 공고 2026-11-03",
+   "url": "https://www.cncae.go.kr/main/board/view.do?baNo=2&boNo=63000885",
+   "seen": "2026-11-04",
+   "deadline": "2026-11-10",
+   "deadline_source": "text",
+   "note": "첨부 「북일고등학교 교육공무직(행정실무원)채용 공고.pdf」에 기록물 관리",
+   "summary": {
+    "school": "충청남도교육청",
+    "kind": "",
+    "count": null,
+    "deadline": "2026-11-10",
+    "line": "충청남도교육청 · ~11/10 접수"
+   },
+   "alive": false
+  },
+  {
+   "id": "site:96d200d40433743b",
+   "kind": "match",
+   "region": "충남",
+   "source": "천안교육지원청",
+   "title": "교육공무직 행정실무원(월급제) 채용 공고 N",
+   "url": "https://www.cncae.go.kr/main/board/view.do?boNo=63000885&baNo=2",
+   "seen": "2026-11-04",
+   "deadline": "2026-11-10",
+   "deadline_source": "text",
+   "note": "첨부 「북일고등학교 교육공무직(행정실무원)채용 공고.pdf」에 기록물 관리",
+   "summary": {
+    "school": "충청남도교육청",
+    "kind": "",
+    "count": null,
+    "deadline": "2026-11-10",
+    "line": "충청남도교육청 · ~11/10 접수"
+   },
+   "alive": false
+  },
+  {
    "id": "site:b06f8e5ae2ad28ae",
    "kind": "unspecified",
    "region": "충남",
@@ -4159,6 +4139,26 @@
    "deadline_source": "text",
    "note": "글을 열지 못함(HTTP 404) — 직접 확인",
    "summary": {},
+   "alive": false
+  },
+  {
+   "id": "site:49e7ba754fbbcc29",
+   "kind": "match",
+   "region": "충남",
+   "source": "예산교육지원청",
+   "title": "2026학년도 덕산고등학교 교육공무직원(조리실무사) 결원 대체인력 채용 공고",
+   "url": "https://www.cnyse.go.kr/board/read.action?q=ee5840b1000214badaae0e1e122554c6b4c04f899db4e0a2a7f47fb6dadb836b2f67dbc2e17bd80a1a07b2764a2adc849760fb02bed359d576bc5e3eaa182d78",
+   "seen": "2026-11-04",
+   "deadline": "2026-11-03",
+   "deadline_source": "text",
+   "note": "첨부파일 이름에 기록연구",
+   "summary": {
+    "school": "덕산고등학교",
+    "kind": "공립",
+    "count": null,
+    "deadline": "2026-11-03",
+    "line": "덕산고등학교(공립) · ~11/03 접수"
+   },
    "alive": false
   },
   {
@@ -7180,14 +7180,14 @@
   "❌ 지방공무원시험 게시판: 주소 2개 모두 접속 실패(접속 안 됨)",
   "❌ 교육공무직 채용시험 게시판: 주소 2개 모두 접속 실패(접속 안 됨)",
   "❌ 고시/공고: 주소 2개 모두 접속 실패(접속 안 됨)",
-  "✅ 교육청·교육지원청 누리집: 34곳 중 25곳 확인 (채용 메뉴 19곳)"
+  "✅ 교육청·교육지원청 누리집: 34곳 중 20곳 확인 (채용 메뉴 16곳)"
  ],
  "fails": {
-  "recruit": 1,
-  "preplan": 1,
-  "govexam": 1,
-  "pubexam": 1,
-  "gosi": 1,
+  "recruit": 2,
+  "preplan": 2,
+  "govexam": 2,
+  "pubexam": 2,
+  "gosi": 2,
   "office": 0
  }
 }
