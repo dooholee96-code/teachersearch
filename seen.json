@@ -1363,10 +1363,10 @@
   ]
  },
  "fails": {
-  "recruit": 2,
-  "preplan": 2,
-  "exam": 2,
-  "gosi": 2,
+  "recruit": 3,
+  "preplan": 3,
+  "exam": 3,
+  "gosi": 3,
   "office": 0,
   "school": 0
  },
