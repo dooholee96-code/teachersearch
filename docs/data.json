@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:10+09:00",
+ "updated": "2026-12-06T04:37+09:00",
  "profile": "art",
  "title": "미술 티오",
  "icon": "🎨",
@@ -720,34 +720,6 @@
    "alive": true
   },
   {
-   "id": "site:05437c123016c44a",
-   "kind": "unspecified",
-   "region": "대전",
-   "source": "대전이문고등학교",
-   "title": "2027학년도 대전광역시 중등학교 교사 임용후보자 선정경쟁시험 제1차 시험장소 공고",
-   "url": "https://imunhs.djsch.kr/boardCnts/view.do?m=0502&boardID=50653&boardSeq=9872105&lev=0&action=view",
-   "seen": "2026-11-21",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
-   "summary": {},
-   "alive": true
-  },
-  {
-   "id": "site:f11dc1d17e3d3b58",
-   "kind": "unspecified",
-   "region": "대전",
-   "source": "신탄진중학교",
-   "title": "2027학년도 대전광역시 중등학교 교사 임용후보자 선정경쟁시험 제1차 시험장소 공고",
-   "url": "https://stjms.djsch.kr/boardCnts/view.do?m=0201&boardID=42927&boardSeq=9872108&lev=0&action=view",
-   "seen": "2026-11-21",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
-   "summary": {},
-   "alive": true
-  },
-  {
    "id": "site:c8b9b44d87608624",
    "kind": "match",
    "region": "전북",
@@ -992,18 +964,32 @@
    "alive": true
   },
   {
-   "id": "gosi:1208626",
-   "kind": "exam",
-   "region": "전북",
-   "source": "고시/공고",
-   "title": "[공고] 2027.3.1.자 초빙(공모)교사제 임용을 위한 응모 요강 공고",
-   "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000004&menuCd=DOM_000000103002000000&orderBy=REGISTER_DATE:DESC&paging=ok&startPage=1&searchOperation=AND&dataSid=1208626",
-   "seen": "2026-11-05",
+   "id": "site:05437c123016c44a",
+   "kind": "unspecified",
+   "region": "대전",
+   "source": "대전이문고등학교",
+   "title": "2027학년도 대전광역시 중등학교 교사 임용후보자 선정경쟁시험 제1차 시험장소 공고",
+   "url": "https://imunhs.djsch.kr/boardCnts/view.do?m=0502&boardID=50653&boardSeq=9872105&lev=0&action=view",
+   "seen": "2026-11-21",
    "deadline": null,
    "deadline_source": "text",
-   "note": "",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
    "summary": {},
-   "alive": true
+   "alive": false
+  },
+  {
+   "id": "site:f11dc1d17e3d3b58",
+   "kind": "unspecified",
+   "region": "대전",
+   "source": "신탄진중학교",
+   "title": "2027학년도 대전광역시 중등학교 교사 임용후보자 선정경쟁시험 제1차 시험장소 공고",
+   "url": "https://stjms.djsch.kr/boardCnts/view.do?m=0201&boardID=42927&boardSeq=9872108&lev=0&action=view",
+   "seen": "2026-11-21",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": false
   },
   {
    "id": "recruit:1214579",
@@ -2162,6 +2148,20 @@
    "deadline": null,
    "deadline_source": "text",
    "note": "글을 열지 못함(HTTP 404) — 직접 확인",
+   "summary": {},
+   "alive": false
+  },
+  {
+   "id": "gosi:1208626",
+   "kind": "exam",
+   "region": "전북",
+   "source": "고시/공고",
+   "title": "[공고] 2027.3.1.자 초빙(공모)교사제 임용을 위한 응모 요강 공고",
+   "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000004&menuCd=DOM_000000103002000000&orderBy=REGISTER_DATE:DESC&paging=ok&startPage=1&searchOperation=AND&dataSid=1208626",
+   "seen": "2026-11-05",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "",
    "summary": {},
    "alive": false
   },
@@ -4521,14 +4521,14 @@
   "❌ 채용계획 사전공개: 주소 3개 모두 접속 실패(접속 안 됨)",
   "❌ 중등임용시험 게시판: 주소 2개 모두 접속 실패(접속 안 됨)",
   "❌ 고시/공고: 주소 2개 모두 접속 실패(접속 안 됨)",
-  "✅ 교육청·교육지원청 누리집: 34곳 중 20곳 확인 (채용 메뉴 16곳)",
-  "⏭ 사립 중·고 홈페이지: 오늘 이미 확인함"
+  "✅ 교육청·교육지원청 누리집: 34곳 중 25곳 확인 (채용 메뉴 19곳)",
+  "✅ 사립 중·고 홈페이지: 238곳 중 224곳 확인 (채용 메뉴 9곳)"
  ],
  "fails": {
-  "recruit": 3,
-  "preplan": 3,
-  "exam": 3,
-  "gosi": 3,
+  "recruit": 4,
+  "preplan": 4,
+  "exam": 4,
+  "gosi": 4,
   "office": 0,
   "school": 0
  }
