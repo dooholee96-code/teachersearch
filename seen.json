@@ -922,6 +922,10 @@
    "1175672"
   ],
   "school": [
+   "c6dbc5eda87a1d71",
+   "1cbf79c57c9c981d",
+   "5a3bb15c0b37006e",
+   "6ffd5506f2d9a6b9",
    "8da9550f375180af",
    "e6b4abe1b2cd2068",
    "177fe892fa30ece8",
@@ -1363,10 +1367,10 @@
   ]
  },
  "fails": {
-  "recruit": 6,
-  "preplan": 6,
-  "exam": 6,
-  "gosi": 6,
+  "recruit": 7,
+  "preplan": 7,
+  "exam": 7,
+  "gosi": 7,
   "office": 0,
   "school": 0
  },
@@ -5839,6 +5843,44 @@
     "count": 2,
     "deadline": "2026-12-15",
     "line": "충남예술고등학교(공립) · 미술 2명 · ~12/15 접수"
+   }
+  },
+  {
+   "id": "site:c6dbc5eda87a1d71",
+   "kind": "match",
+   "region": "대전",
+   "source": "대전광역시교육청",
+   "title": "07 26.12 채용공고 2027학년도 어은초등학교 한국어학급 미술 강사 채용 공고 이주배경 학생 한국 전통 미술 수업 지도 및 한국 문화 체험 지도 매주 금요일 8:50~12:00 매주 수요일 13:40~15:00",
+   "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3369026&lev=0&s=dje&menuID=030202",
+   "seen": "2026-12-07",
+   "deadline": "2028-01-21",
+   "deadline_source": "text",
+   "note": "",
+   "summary": {
+    "school": "",
+    "kind": "",
+    "count": 1,
+    "deadline": "2028-01-21",
+    "line": "미술 1명 · ~01/21 접수"
+   }
+  },
+  {
+   "id": "site:1cbf79c57c9c981d",
+   "kind": "match",
+   "region": "대전",
+   "source": "대전광역시교육청",
+   "title": "2027학년도 어은초등학교 한국어학급 미술 강사 채용 공고",
+   "url": "https://www.dje.go.kr/boardCnts/list.do?boardID=54&m=030202&s=dje",
+   "seen": "2026-12-07",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "",
+   "summary": {
+    "school": "",
+    "kind": "",
+    "count": null,
+    "deadline": null,
+    "line": ""
    }
   }
  ],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T04:35+09:00",
+ "updated": "2026-12-07T13:07+09:00",
  "profile": "art",
  "title": "미술 티오",
  "icon": "🎨",
@@ -41,6 +41,46 @@
   "미술"
  ],
  "entries": [
+  {
+   "id": "site:c6dbc5eda87a1d71",
+   "kind": "match",
+   "region": "대전",
+   "source": "대전광역시교육청",
+   "title": "07 26.12 채용공고 2027학년도 어은초등학교 한국어학급 미술 강사 채용 공고 이주배경 학생 한국 전통 미술 수업 지도 및 한국 문화 체험 지도 매주 금요일 8:50~12:00 매주 수요일 13:40~15:00",
+   "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3369026&lev=0&s=dje&menuID=030202",
+   "seen": "2026-12-07",
+   "deadline": "2028-01-21",
+   "deadline_source": "text",
+   "note": "",
+   "summary": {
+    "school": "",
+    "kind": "",
+    "count": 1,
+    "deadline": "2028-01-21",
+    "line": "미술 1명 · ~01/21 접수"
+   },
+   "alive": true
+  },
+  {
+   "id": "site:1cbf79c57c9c981d",
+   "kind": "match",
+   "region": "대전",
+   "source": "대전광역시교육청",
+   "title": "2027학년도 어은초등학교 한국어학급 미술 강사 채용 공고",
+   "url": "https://www.dje.go.kr/boardCnts/list.do?boardID=54&m=030202&s=dje",
+   "seen": "2026-12-07",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "",
+   "summary": {
+    "school": "",
+    "kind": "",
+    "count": null,
+    "deadline": null,
+    "line": ""
+   },
+   "alive": true
+  },
   {
    "id": "site:177fe892fa30ece8",
    "kind": "unspecified",
@@ -4522,13 +4562,13 @@
   "❌ 중등임용시험 게시판: 주소 2개 모두 접속 실패(접속 안 됨)",
   "❌ 고시/공고: 주소 2개 모두 접속 실패(접속 안 됨)",
   "✅ 교육청·교육지원청 누리집: 34곳 중 25곳 확인 (채용 메뉴 19곳)",
-  "✅ 사립 중·고 홈페이지: 238곳 중 218곳 확인 (채용 메뉴 8곳)"
+  "⏭ 사립 중·고 홈페이지: 오늘 이미 확인함"
  ],
  "fails": {
-  "recruit": 6,
-  "preplan": 6,
-  "exam": 6,
-  "gosi": 6,
+  "recruit": 7,
+  "preplan": 7,
+  "exam": 7,
+  "gosi": 7,
   "office": 0,
   "school": 0
  }
