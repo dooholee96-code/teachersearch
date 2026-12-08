@@ -907,6 +907,14 @@
    "1175672"
   ],
   "school": [
+   "5fc7c7d3ff7bfd88",
+   "57f2e829d9ec8ace",
+   "dcac8fadd15e3fb8",
+   "4d3e88c75d7a9329",
+   "63f6c8fed0633754",
+   "50ccab6d575ef508",
+   "4af776adef9a9c89",
+   "3824e83b66983fc5",
    "73002fcf40a02ffc",
    "91a64e13fcd669c5",
    "8e59b225e836a728",
@@ -2025,11 +2033,11 @@
   ]
  },
  "fails": {
-  "recruit": 7,
-  "preplan": 7,
-  "govexam": 7,
-  "pubexam": 7,
-  "gosi": 7,
+  "recruit": 8,
+  "preplan": 8,
+  "govexam": 8,
+  "pubexam": 8,
+  "gosi": 8,
   "office": 0
  },
  "schools_scanned": [
@@ -2083,12 +2091,7 @@
   "office:office.jbedu.kr/jbsce",
   "office:office.jbedu.kr/jbwje",
   "office:office.jbedu.kr/jeonjuedu",
-  "office:www.cnbre.go.kr",
-  "office:www.cncae.go.kr",
   "office:www.cne.go.kr",
-  "office:www.cnhsed.go.kr",
-  "office:www.cnnse.go.kr",
-  "office:www.cnsce.go.kr",
   "office:www.djdbe.go.kr/home/main.do",
   "office:www.djdbe.go.kr/ssc/home/main.do",
   "office:www.dje.go.kr/main.do",
@@ -2098,45 +2101,6 @@
  "office_summary_sent": "2026-10-09",
  "started": "2026-10-09T11:33:24.687747+09:00",
  "found": [
-  {
-   "id": "site:4d2d1de544ff6ff8",
-   "kind": "unspecified",
-   "region": "충남",
-   "source": "당진교육지원청",
-   "title": "2026 교육공무직원(언어재활사) 결원 대체인력 채용계획 공고.hwp 다운로드",
-   "url": "https://www.cndje.go.kr/board/dl.action/29ead68a14fcac9a0e25c4486f7d23dd/2026 %EA%B5%90%EC%9C%A1%EA%B3%B5%EB%AC%B4%EC%A7%81%EC%9B%90%28%EC%96%B8%EC%96%B4%EC%9E%AC%ED%99%9C%EC%82%AC%29 %EA%B2%B0%EC%9B%90 %EB%8C%80%EC%B2%B4%EC%9D%B8%EB%A0%A5 %EC%B1%84%EC%9A%A9%EA%B3%84%ED%9A%8D %EA%B3%B5%EA%B3%A0.hwp?q=72a0754f73d46531ed0861cfe708979bf4937e9587735f473f53d6d7311cf10341f2cecd809cdcd7072a04867d9a05ad60290c3e3be2910063cc1407aa620014",
-   "seen": "2026-10-23",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "글을 열지 못함(HTTP 404) — 직접 확인",
-   "summary": {}
-  },
-  {
-   "id": "site:39015c88530289ca",
-   "kind": "unspecified",
-   "region": "충남",
-   "source": "부여교육지원청",
-   "title": "2026학년도 교육공무직원(조리실무사) 대체인력 채용 공고.hwp 다운로드",
-   "url": "https://www.cnbye.go.kr/board/dl.action/7cb953b57d5e6e642cc0815d5c285a9b/2026%ED%95%99%EB%85%84%EB%8F%84 %EA%B5%90%EC%9C%A1%EA%B3%B5%EB%AC%B4%EC%A7%81%EC%9B%90%28%EC%A1%B0%EB%A6%AC%EC%8B%A4%EB%AC%B4%EC%82%AC%29 %EB%8C%80%EC%B2%B4%EC%9D%B8%EB%A0%A5 %EC%B1%84%EC%9A%A9 %EA%B3%B5%EA%B3%A0.hwp?q=3ced98091623f45ec2409acd58557af70b090e61178600b6fe4a8e2dabd646ba8d7b1f39abd11809970a83ab474acd86801bbd3a6160b58e30550f288f8f9370",
-   "seen": "2026-10-23",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "글을 열지 못함(HTTP 404) — 직접 확인",
-   "summary": {}
-  },
-  {
-   "id": "site:0248065d3dd03cac",
-   "kind": "unspecified",
-   "region": "충남",
-   "source": "부여교육지원청",
-   "title": "2026년 합송초등학교 교육공무직원(교무행정사) 결원대체 인력(기간제) 채용 공고.hwp 다운로드",
-   "url": "https://www.cnbye.go.kr/board/dl.action/7cb953b57d5e6e642cc0815d5c285a9b/2026%EB%85%84 %ED%95%A9%EC%86%A1%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90 %EA%B5%90%EC%9C%A1%EA%B3%B5%EB%AC%B4%EC%A7%81%EC%9B%90%28%EA%B5%90%EB%AC%B4%ED%96%89%EC%A0%95%EC%82%AC%29 %EA%B2%B0%EC%9B%90%EB%8C%80%EC%B2%B4 %EC%9D%B8%EB%A0%A5%28%EA%B8%B0%EA%B0%84%EC%A0%9C%29 %EC%B1%84%EC%9A%A9 %EA%B3%B5%EA%B3%A0.hwp?q=3ced98091623f45ec2409acd58557af70b090e61178600b6fe4a8e2dabd646ba4f8b1f7d33a3a29e4655355ad963f3d8678ed07e6f8a45dc32406d15f17d1254",
-   "seen": "2026-10-23",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "글을 열지 못함(HTTP 404) — 직접 확인",
-   "summary": {}
-  },
   {
    "id": "site:db7848122ec6b6c3",
    "kind": "unspecified",
@@ -8729,7 +8693,64 @@
    "deadline_source": "text",
    "note": "글을 열지 못함(HTTP 404) — 직접 확인",
    "summary": {}
+  },
+  {
+   "id": "site:50ccab6d575ef508",
+   "kind": "match",
+   "region": "대전",
+   "source": "대전광역시교육청",
+   "title": "08 26.12 채용공고 대전학생교육문화원 기간제 교육공무직원(청소실무사) 채용 공고 원서접수 기간은 2026. 12. 9.(수) 09:00 ~ 12. 14.(월) 10:00까지 입니다. 자세한 내용은 공고문을 참고해주시기 바랍니다.",
+   "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3369117&lev=0&s=dje&menuID=030202",
+   "seen": "2026-12-08",
+   "deadline": "2027-12-31",
+   "deadline_source": "text",
+   "note": "첨부 「대전학생교육문화원 특수운영직군(청소실무사) 결원대체 기간제 근로자 채용 공고.hwpx」에 기록관리",
+   "summary": {
+    "school": "산성어린이도서관",
+    "kind": "",
+    "count": null,
+    "deadline": "2027-12-31",
+    "line": "산성어린이도서관 · ~12/31 접수"
+   }
+  },
+  {
+   "id": "site:4af776adef9a9c89",
+   "kind": "match",
+   "region": "대전",
+   "source": "대전광역시교육청",
+   "title": "08 26.12 채용공고 대전학생교육문화원 기간제 교육공무직원(당직실무사) 채용 공고 원서접수 기간은 2026. 12. 9.(수) 09:00 ~ 12. 14.(월) 10:00까지입니다. 자세한 내용은 공고문을 참고해주시기 바랍니다.",
+   "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3369116&lev=0&s=dje&menuID=030202",
+   "seen": "2026-12-08",
+   "deadline": "2027-12-31",
+   "deadline_source": "text",
+   "note": "첨부 「대전학생교육문화원 특수운영직군(당직실무사) 결원대체 기간제 근로자 채용 공고.hwpx」에 기록관리",
+   "summary": {
+    "school": "대전광역시교육청",
+    "kind": "",
+    "count": null,
+    "deadline": "2027-12-31",
+    "line": "대전광역시교육청 · ~12/31 접수"
+   }
+  },
+  {
+   "id": "site:3824e83b66983fc5",
+   "kind": "match",
+   "region": "대전",
+   "source": "대전광역시교육청",
+   "title": "08 26.12 채용공고 금성초등학교병설유치원 기간제공무직원(유치원방과후과정업무실무사) 채용 공고 기간제 교육공무직원(유치원방과후과정업무실무사)채용을 위해 붙임과 같이 공고하여 모집하고자 합니다. (붙임자료 참고)",
+   "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3369108&lev=0&s=dje&menuID=030202",
+   "seen": "2026-12-08",
+   "deadline": "2027-12-31",
+   "deadline_source": "text",
+   "note": "첨부 「유치원기간제공무직원(유치원방과후과정업무실무사) 채용공고.pdf」에 기록관리",
+   "summary": {
+    "school": "대전광역시교육청",
+    "kind": "",
+    "count": null,
+    "deadline": "2027-12-31",
+    "line": "대전광역시교육청 · ~12/31 접수"
+   }
   }
  ],
- "last_error_alert": "2026-12-07T04:45:51.404682+09:00"
+ "last_error_alert": "2026-12-08T10:04:21.196746+09:00"
 }
