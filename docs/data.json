@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:05+09:00",
+ "updated": "2026-12-09T07:41+09:00",
  "profile": "art",
  "title": "미술 티오",
  "icon": "🎨",
@@ -622,48 +622,6 @@
    "alive": true
   },
   {
-   "id": "site:a73446f8f58c18a6",
-   "kind": "unspecified",
-   "region": "충남",
-   "source": "태안교육지원청",
-   "title": "★2026학년도 기간제교원 위탁채용 공고문.hwp 다운로드",
-   "url": "https://www.cntae.go.kr/board/dl.action/eabfe143adebe134bfe89259158af862/%E2%98%852026%ED%95%99%EB%85%84%EB%8F%84 %EA%B8%B0%EA%B0%84%EC%A0%9C%EA%B5%90%EC%9B%90 %EC%9C%84%ED%83%81%EC%B1%84%EC%9A%A9 %EA%B3%B5%EA%B3%A0%EB%AC%B8.hwp?q=142bc42c2df6dd5fedc39fed3b28250440bd4e9062f4fdf4b53193c7b2f3adc6e9300dee6b84c1e51a04252676164da1b2b16500b73fd0e914604c2b14da4699",
-   "seen": "2026-11-24",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "글을 열지 못함(HTTP 404) — 직접 확인",
-   "summary": {},
-   "alive": true
-  },
-  {
-   "id": "site:ad531487d8f668a6",
-   "kind": "unspecified",
-   "region": "충남",
-   "source": "태안교육지원청",
-   "title": "★기간제교원 위탁채용 최종 합격자 공고문외(1건).zip 다운로드",
-   "url": "https://www.cntae.go.kr/board/dl.action/eabfe143adebe134bfe89259158af862/%E2%98%85%EA%B8%B0%EA%B0%84%EC%A0%9C%EA%B5%90%EC%9B%90 %EC%9C%84%ED%83%81%EC%B1%84%EC%9A%A9 %EC%B5%9C%EC%A2%85 %ED%95%A9%EA%B2%A9%EC%9E%90 %EA%B3%B5%EA%B3%A0%EB%AC%B8%EC%99%B8%281%EA%B1%B4%29.zip?q=142bc42c2df6dd5fedc39fed3b28250440bd4e9062f4fdf4b53193c7b2f3adc652cc0fc333ecd2a4b573303882f3449c9aad8c74171c372d934423f68dabea58",
-   "seen": "2026-11-24",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "글을 열지 못함(HTTP 404) — 직접 확인",
-   "summary": {},
-   "alive": true
-  },
-  {
-   "id": "site:32a343326be97460",
-   "kind": "unspecified",
-   "region": "충남",
-   "source": "태안교육지원청",
-   "title": "★2026학년도 2차 기간제교원 위탁채용 재공고문.hwp 다운로드",
-   "url": "https://www.cntae.go.kr/board/dl.action/eabfe143adebe134bfe89259158af862/%E2%98%852026%ED%95%99%EB%85%84%EB%8F%84 2%EC%B0%A8 %EA%B8%B0%EA%B0%84%EC%A0%9C%EA%B5%90%EC%9B%90 %EC%9C%84%ED%83%81%EC%B1%84%EC%9A%A9 %EC%9E%AC%EA%B3%B5%EA%B3%A0%EB%AC%B8.hwp?q=142bc42c2df6dd5fedc39fed3b28250440bd4e9062f4fdf4b53193c7b2f3adc6ba299a202a0ed473a234d37c58dbb405bd590377e384a49cd61a5481b1715871",
-   "seen": "2026-11-24",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "글을 열지 못함(HTTP 404) — 직접 확인",
-   "summary": {},
-   "alive": true
-  },
-  {
    "id": "site:79682b6cf00ac35c",
    "kind": "match",
    "region": "전북",
@@ -900,6 +858,48 @@
     "line": "전주해성고등학교(사립) · ~12/01 접수"
    },
    "alive": true
+  },
+  {
+   "id": "site:a73446f8f58c18a6",
+   "kind": "unspecified",
+   "region": "충남",
+   "source": "태안교육지원청",
+   "title": "★2026학년도 기간제교원 위탁채용 공고문.hwp 다운로드",
+   "url": "https://www.cntae.go.kr/board/dl.action/eabfe143adebe134bfe89259158af862/%E2%98%852026%ED%95%99%EB%85%84%EB%8F%84 %EA%B8%B0%EA%B0%84%EC%A0%9C%EA%B5%90%EC%9B%90 %EC%9C%84%ED%83%81%EC%B1%84%EC%9A%A9 %EA%B3%B5%EA%B3%A0%EB%AC%B8.hwp?q=142bc42c2df6dd5fedc39fed3b28250440bd4e9062f4fdf4b53193c7b2f3adc6e9300dee6b84c1e51a04252676164da1b2b16500b73fd0e914604c2b14da4699",
+   "seen": "2026-11-24",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "글을 열지 못함(HTTP 404) — 직접 확인",
+   "summary": {},
+   "alive": false
+  },
+  {
+   "id": "site:ad531487d8f668a6",
+   "kind": "unspecified",
+   "region": "충남",
+   "source": "태안교육지원청",
+   "title": "★기간제교원 위탁채용 최종 합격자 공고문외(1건).zip 다운로드",
+   "url": "https://www.cntae.go.kr/board/dl.action/eabfe143adebe134bfe89259158af862/%E2%98%85%EA%B8%B0%EA%B0%84%EC%A0%9C%EA%B5%90%EC%9B%90 %EC%9C%84%ED%83%81%EC%B1%84%EC%9A%A9 %EC%B5%9C%EC%A2%85 %ED%95%A9%EA%B2%A9%EC%9E%90 %EA%B3%B5%EA%B3%A0%EB%AC%B8%EC%99%B8%281%EA%B1%B4%29.zip?q=142bc42c2df6dd5fedc39fed3b28250440bd4e9062f4fdf4b53193c7b2f3adc652cc0fc333ecd2a4b573303882f3449c9aad8c74171c372d934423f68dabea58",
+   "seen": "2026-11-24",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "글을 열지 못함(HTTP 404) — 직접 확인",
+   "summary": {},
+   "alive": false
+  },
+  {
+   "id": "site:32a343326be97460",
+   "kind": "unspecified",
+   "region": "충남",
+   "source": "태안교육지원청",
+   "title": "★2026학년도 2차 기간제교원 위탁채용 재공고문.hwp 다운로드",
+   "url": "https://www.cntae.go.kr/board/dl.action/eabfe143adebe134bfe89259158af862/%E2%98%852026%ED%95%99%EB%85%84%EB%8F%84 2%EC%B0%A8 %EA%B8%B0%EA%B0%84%EC%A0%9C%EA%B5%90%EC%9B%90 %EC%9C%84%ED%83%81%EC%B1%84%EC%9A%A9 %EC%9E%AC%EA%B3%B5%EA%B3%A0%EB%AC%B8.hwp?q=142bc42c2df6dd5fedc39fed3b28250440bd4e9062f4fdf4b53193c7b2f3adc6ba299a202a0ed473a234d37c58dbb405bd590377e384a49cd61a5481b1715871",
+   "seen": "2026-11-24",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "글을 열지 못함(HTTP 404) — 직접 확인",
+   "summary": {},
+   "alive": false
   },
   {
    "id": "site:10bccb089d0bff09",
@@ -4632,13 +4632,13 @@
   "❌ 중등임용시험 게시판: 주소 2개 모두 접속 실패(접속 안 됨)",
   "❌ 고시/공고: 주소 2개 모두 접속 실패(접속 안 됨)",
   "✅ 교육청·교육지원청 누리집: 34곳 중 20곳 확인 (채용 메뉴 16곳)",
-  "⏭ 사립 중·고 홈페이지: 오늘 이미 확인함"
+  "✅ 사립 중·고 홈페이지: 238곳 중 216곳 확인 (채용 메뉴 9곳)"
  ],
  "fails": {
-  "recruit": 9,
-  "preplan": 9,
-  "exam": 9,
-  "gosi": 9,
+  "recruit": 10,
+  "preplan": 10,
+  "exam": 10,
+  "gosi": 10,
   "office": 0,
   "school": 0
  }
