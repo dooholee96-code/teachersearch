@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T09:53+09:00",
+ "updated": "2026-12-08T17:05+09:00",
  "profile": "art",
  "title": "미술 티오",
  "icon": "🎨",
@@ -66,6 +66,48 @@
    "deadline": null,
    "deadline_source": "text",
    "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
+  {
+   "id": "site:04a2323f45e07a51",
+   "kind": "unspecified",
+   "region": "대전",
+   "source": "대전광역시교육청",
+   "title": "08 26.12 채용공고 변경-한밭교육박물관 기간제 당직실무사 채용 변경 공고 한밭교육박물관 공고 제2026-5호(2026.12.3.)에 따른 기간제 당직실무사 공개 채용 일정 중 면접심사 시간을 아래와 같이 변경 공고합니다. - 변경 전: 2026.12.21.(월) 14:00 - 변경 후: 2026.12.21.(월) 10:00",
+   "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3369214&lev=0&s=dje&menuID=030202",
+   "seen": "2026-12-08",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
+  {
+   "id": "site:68fe1b1d7a557f96",
+   "kind": "unspecified",
+   "region": "충남",
+   "source": "충청남도교육청",
+   "title": "2027.3.1.자 연무마이스터고등학교 초빙교사 선발 계획 공고",
+   "url": "https://www.cne.go.kr/boardCnts/view.do?boardID=46&boardSeq=2379954&lev=0&searchType=null&statusYN=W&page=1&s=cne&m=021201&opType=N",
+   "seen": "2026-12-08",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부 「WA_Situation.html?MenuCD=110」를 읽지 못함 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
+  {
+   "id": "site:71b8419d5661e068",
+   "kind": "unspecified",
+   "region": "충남",
+   "source": "충청남도교육청",
+   "title": "2027.3.1.자 임용 덕산고등학교 초빙교사 선발 계획 공고",
+   "url": "https://www.cne.go.kr/boardCnts/view.do?boardID=46&boardSeq=2379925&lev=0&searchType=null&statusYN=W&page=1&s=cne&m=021201&opType=N",
+   "seen": "2026-12-08",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부 「WA_Situation.html?MenuCD=110」를 읽지 못함 — 직접 확인",
    "summary": {},
    "alive": true
   },
@@ -4590,13 +4632,13 @@
   "❌ 중등임용시험 게시판: 주소 2개 모두 접속 실패(접속 안 됨)",
   "❌ 고시/공고: 주소 2개 모두 접속 실패(접속 안 됨)",
   "✅ 교육청·교육지원청 누리집: 34곳 중 20곳 확인 (채용 메뉴 16곳)",
-  "✅ 사립 중·고 홈페이지: 238곳 중 225곳 확인 (채용 메뉴 11곳)"
+  "⏭ 사립 중·고 홈페이지: 오늘 이미 확인함"
  ],
  "fails": {
-  "recruit": 8,
-  "preplan": 8,
-  "exam": 8,
-  "gosi": 8,
+  "recruit": 9,
+  "preplan": 9,
+  "exam": 9,
+  "gosi": 9,
   "office": 0,
   "school": 0
  }
