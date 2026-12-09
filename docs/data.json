@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:41+09:00",
+ "updated": "2026-12-09T16:34+09:00",
  "profile": "art",
  "title": "미술 티오",
  "icon": "🎨",
@@ -41,6 +41,40 @@
   "미술"
  ],
  "entries": [
+  {
+   "id": "site:586522f4e452e061",
+   "kind": "unspecified",
+   "region": "전북",
+   "source": "전주교육지원청",
+   "title": "2027학년도 클나무 재능키움 프로젝트 전문강사 모집(영상제작)",
+   "url": "https://office.jbedu.kr/jeonjuedu/M01050901/view/7011863.do",
+   "seen": "2026-12-09",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
+  {
+   "id": "site:675f548fee3d3ce2",
+   "kind": "match",
+   "region": "대전",
+   "source": "대전광역시교육청",
+   "title": "09 26.12 채용공고 2026학년도 맞춤형 프로그램 강사(겨울방학대체)재공고(대전 원앙초)",
+   "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3369384&lev=0&s=dje&menuID=030202",
+   "seen": "2026-12-09",
+   "deadline": "2027-02-23",
+   "deadline_source": "text",
+   "note": "본문에 미술",
+   "summary": {
+    "school": "제출하고",
+    "kind": "공립",
+    "count": 1,
+    "deadline": "2027-02-23",
+    "line": "제출하고(공립) · 미술 1명 · ~02/23 접수"
+   },
+   "alive": true
+  },
   {
    "id": "site:5afbda78e737b903",
    "kind": "unspecified",
@@ -4631,14 +4665,14 @@
   "❌ 채용계획 사전공개: 주소 3개 모두 접속 실패(접속 안 됨)",
   "❌ 중등임용시험 게시판: 주소 2개 모두 접속 실패(접속 안 됨)",
   "❌ 고시/공고: 주소 2개 모두 접속 실패(접속 안 됨)",
-  "✅ 교육청·교육지원청 누리집: 34곳 중 20곳 확인 (채용 메뉴 16곳)",
-  "✅ 사립 중·고 홈페이지: 238곳 중 216곳 확인 (채용 메뉴 9곳)"
+  "✅ 교육청·교육지원청 누리집: 34곳 중 20곳 확인 (채용 메뉴 15곳)",
+  "⏭ 사립 중·고 홈페이지: 오늘 이미 확인함"
  ],
  "fails": {
-  "recruit": 10,
-  "preplan": 10,
-  "exam": 10,
-  "gosi": 10,
+  "recruit": 11,
+  "preplan": 11,
+  "exam": 11,
+  "gosi": 11,
   "office": 0,
   "school": 0
  }
