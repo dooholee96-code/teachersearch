@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:39+09:00",
+ "updated": "2026-12-10T20:18+09:00",
  "profile": "records",
  "title": "기록연구사 티오",
  "icon": "📋",
@@ -41,6 +41,26 @@
   "기록관 "
  ],
  "entries": [
+  {
+   "id": "site:6217e4128ebfaf96",
+   "kind": "match",
+   "region": "충남",
+   "source": "충청남도교육청",
+   "title": "한일고등학교 본교 교육공무직원(조리실무사)을 아래와 같이 채용하고자 합니다. 1. 직종 및 인원: 조리실무사 2명 2. 근무기간: 20... 2026-12-10",
+   "url": "https://www.cne.go.kr/boardCnts/view.do?boardID=704&boardSeq=2380209&lev=0&searchType=null&statusYN=W&page=1&s=cne&m=020201&opType=N",
+   "seen": "2026-12-10",
+   "deadline": "2026-12-16",
+   "deadline_source": "text",
+   "note": "첨부 「2027학년도 한일고등학교 교육공무직원(조리실무사) 채용공고.hwp」에 기록물 관리",
+   "summary": {
+    "school": "한일고등학교",
+    "kind": "사립",
+    "count": null,
+    "deadline": "2026-12-16",
+    "line": "한일고등학교(사립) · ~12/16 접수"
+   },
+   "alive": true
+  },
   {
    "id": "site:50ccab6d575ef508",
    "kind": "match",
@@ -590,26 +610,6 @@
     "count": null,
     "deadline": "2027-01-08",
     "line": "대전광역시교육청 · ~01/08 접수"
-   },
-   "alive": true
-  },
-  {
-   "id": "site:87a4efe335f859f8",
-   "kind": "match",
-   "region": "대전",
-   "source": "대전광역시교육청",
-   "title": "09 26.11 채용공고 대전삼천초등학교 교육공무직 조리실무사(기간제) 채용 공고 자세한 내용은 첨부파일을 확인하여 주시기 바랍니다.",
-   "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3366943&lev=0&s=dje&menuID=030202",
-   "seen": "2026-11-09",
-   "deadline": "2027-02-28",
-   "deadline_source": "text",
-   "note": "첨부 「대전삼천초등학교 조리실무사(기간제) 채용 공고(2026년 11월).hwpx」에 기록관리",
-   "summary": {
-    "school": "대전광역시교육청",
-    "kind": "",
-    "count": null,
-    "deadline": "2027-02-28",
-    "line": "대전광역시교육청 · ~02/28 접수"
    },
    "alive": true
   },
@@ -2879,6 +2879,26 @@
    "deadline_source": "text",
    "note": "글을 열지 못함(HTTP 404) — 직접 확인",
    "summary": {},
+   "alive": false
+  },
+  {
+   "id": "site:87a4efe335f859f8",
+   "kind": "match",
+   "region": "대전",
+   "source": "대전광역시교육청",
+   "title": "09 26.11 채용공고 대전삼천초등학교 교육공무직 조리실무사(기간제) 채용 공고 자세한 내용은 첨부파일을 확인하여 주시기 바랍니다.",
+   "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3366943&lev=0&s=dje&menuID=030202",
+   "seen": "2026-11-09",
+   "deadline": "2027-02-28",
+   "deadline_source": "text",
+   "note": "첨부 「대전삼천초등학교 조리실무사(기간제) 채용 공고(2026년 11월).hwpx」에 기록관리",
+   "summary": {
+    "school": "대전광역시교육청",
+    "kind": "",
+    "count": null,
+    "deadline": "2027-02-28",
+    "line": "대전광역시교육청 · ~02/28 접수"
+   },
    "alive": false
   },
   {
@@ -6842,20 +6862,6 @@
    "alive": false
   },
   {
-   "id": "site:db7848122ec6b6c3",
-   "kind": "unspecified",
-   "region": "충남",
-   "source": "부여교육지원청",
-   "title": "2026년 부여중학교 교육공무직원(교무행정사) 결원대체 기간제인력 채용 공고(2차).hwp 다운로드",
-   "url": "https://www.cnbye.go.kr/board/dl.action/7cb953b57d5e6e642cc0815d5c285a9b/2026%EB%85%84 %EB%B6%80%EC%97%AC%EC%A4%91%ED%95%99%EA%B5%90 %EA%B5%90%EC%9C%A1%EA%B3%B5%EB%AC%B4%EC%A7%81%EC%9B%90%28%EA%B5%90%EB%AC%B4%ED%96%89%EC%A0%95%EC%82%AC%29 %EA%B2%B0%EC%9B%90%EB%8C%80%EC%B2%B4 %EA%B8%B0%EA%B0%84%EC%A0%9C%EC%9D%B8%EB%A0%A5 %EC%B1%84%EC%9A%A9 %EA%B3%B5%EA%B3%A0%282%EC%B0%A8%29.hwp?q=3ced98091623f45ec2409acd58557af70b090e61178600b6fe4a8e2dabd646ba1a501c4ada4ba9068ecc2adaca6cdcdc824bf41b131986338a80de322b8428b4",
-   "seen": "2026-10-23",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "글을 열지 못함(HTTP 404) — 직접 확인",
-   "summary": {},
-   "alive": false
-  },
-  {
    "id": "site:55b5d9e30f4a00f6",
    "kind": "unspecified",
    "region": "충남",
@@ -7198,14 +7204,14 @@
   "❌ 지방공무원시험 게시판: 주소 2개 모두 접속 실패(접속 안 됨)",
   "❌ 교육공무직 채용시험 게시판: 주소 2개 모두 접속 실패(접속 안 됨)",
   "❌ 고시/공고: 주소 2개 모두 접속 실패(접속 안 됨)",
-  "✅ 교육청·교육지원청 누리집: 34곳 중 20곳 확인 (채용 메뉴 15곳)"
+  "✅ 교육청·교육지원청 누리집: 34곳 중 20곳 확인 (채용 메뉴 16곳)"
  ],
  "fails": {
-  "recruit": 11,
-  "preplan": 11,
-  "govexam": 11,
-  "pubexam": 11,
-  "gosi": 11,
+  "recruit": 12,
+  "preplan": 12,
+  "govexam": 12,
+  "pubexam": 12,
+  "gosi": 12,
   "office": 0
  }
 }
