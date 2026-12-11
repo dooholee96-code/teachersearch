@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:11+09:00",
+ "updated": "2026-12-11T13:53+09:00",
  "profile": "art",
  "title": "미술 티오",
  "icon": "🎨",
@@ -41,6 +41,48 @@
   "미술"
  ],
  "entries": [
+  {
+   "id": "site:76f2028735d1a7d2",
+   "kind": "unspecified",
+   "region": "전북",
+   "source": "군산교육지원청",
+   "title": "늘봄학교 학교채움 개인위탁 외부강사 채용 공고",
+   "url": "https://office.jbedu.kr/jbgse/M01040301/view/7014087.do",
+   "seen": "2026-12-11",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
+  {
+   "id": "site:9828bc769f24a15e",
+   "kind": "unspecified",
+   "region": "전북",
+   "source": "군산교육지원청",
+   "title": "2026학년도 야구부 늘봄학교 프로그램(심화) 강사 채용 공고",
+   "url": "https://office.jbedu.kr/jbgse/M01040301/view/7013789.do",
+   "seen": "2026-12-11",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
+  {
+   "id": "site:ece136a7267749e8",
+   "kind": "unspecified",
+   "region": "충남",
+   "source": "충청남도교육청",
+   "title": "2027.3.1.자 연무마이스터고등학교 초빙교사 선발 계획 재공고",
+   "url": "https://www.cne.go.kr/boardCnts/view.do?boardID=46&boardSeq=2380260&lev=0&searchType=null&statusYN=W&page=1&s=cne&m=021201&opType=N",
+   "seen": "2026-12-11",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부 「WA_Situation.html?MenuCD=110」를 읽지 못함 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
   {
    "id": "site:5b1f9522e5c039ca",
    "kind": "unspecified",
@@ -642,20 +684,6 @@
    "alive": true
   },
   {
-   "id": "site:bd37bbb079c2627f",
-   "kind": "unspecified",
-   "region": "전북",
-   "source": "남원교육지원청",
-   "title": "2026년 전북특별자치도교육청남원학생교육문화관 수영장 수영강사 신규채용 공고",
-   "url": "https://office.jbedu.kr/jbnwe/M010504/view/6995044.do",
-   "seen": "2026-11-26",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
-   "summary": {},
-   "alive": true
-  },
-  {
    "id": "site:75af61a8bb30a77e",
    "kind": "exam",
    "region": "충남",
@@ -906,6 +934,20 @@
     "line": "전주해성고등학교(사립) · ~12/01 접수"
    },
    "alive": true
+  },
+  {
+   "id": "site:bd37bbb079c2627f",
+   "kind": "unspecified",
+   "region": "전북",
+   "source": "남원교육지원청",
+   "title": "2026년 전북특별자치도교육청남원학생교육문화관 수영장 수영강사 신규채용 공고",
+   "url": "https://office.jbedu.kr/jbnwe/M010504/view/6995044.do",
+   "seen": "2026-11-26",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": false
   },
   {
    "id": "site:83be7e7eb0deb5bb",
@@ -4693,14 +4735,14 @@
   "❌ 채용계획 사전공개: 주소 3개 모두 접속 실패(접속 안 됨)",
   "❌ 중등임용시험 게시판: 주소 2개 모두 접속 실패(접속 안 됨)",
   "❌ 고시/공고: 주소 2개 모두 접속 실패(접속 안 됨)",
-  "✅ 교육청·교육지원청 누리집: 34곳 중 20곳 확인 (채용 메뉴 16곳)",
-  "✅ 사립 중·고 홈페이지: 238곳 중 236곳 확인 (채용 메뉴 14곳)"
+  "✅ 교육청·교육지원청 누리집: 34곳 중 25곳 확인 (채용 메뉴 19곳)",
+  "✅ 사립 중·고 홈페이지: 238곳 중 212곳 확인 (채용 메뉴 11곳)"
  ],
  "fails": {
-  "recruit": 12,
-  "preplan": 12,
-  "exam": 12,
-  "gosi": 12,
+  "recruit": 13,
+  "preplan": 13,
+  "exam": 13,
+  "gosi": 13,
   "office": 0,
   "school": 0
  }

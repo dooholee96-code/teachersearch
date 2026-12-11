@@ -907,6 +907,22 @@
    "1175672"
   ],
   "school": [
+   "9c3cb89dc4514931",
+   "f7f474534913f15a",
+   "3e59604e36f0bcfa",
+   "d978dec78fadf708",
+   "1df1f6dcb2d2cb67",
+   "11ad505f7633d892",
+   "6bb4584d83a00a77",
+   "79f253e6c658b830",
+   "6babd5e27442c71d",
+   "3189dc473514041e",
+   "0940d965a37eaed5",
+   "335abd3cacd605cf",
+   "4b0a50c17ad34fb0",
+   "be565da64cd2824e",
+   "445465ba334db980",
+   "40d2252047ba42f4",
    "02a93c6783efc9ab",
    "fac42ec8bfa80861",
    "8fdbc7c1c3dc3a91",
@@ -2044,11 +2060,11 @@
   ]
  },
  "fails": {
-  "recruit": 12,
-  "preplan": 12,
-  "govexam": 12,
-  "pubexam": 12,
-  "gosi": 12,
+  "recruit": 13,
+  "preplan": 13,
+  "govexam": 13,
+  "pubexam": 13,
+  "gosi": 13,
   "office": 0
  },
  "schools_scanned": [
@@ -2095,14 +2111,18 @@
   "office:office.jbedu.kr/jbime",
   "office:office.jbedu.kr/jbise",
   "office:office.jbedu.kr/jbjae",
-  "office:office.jbedu.kr/jbjse",
   "office:office.jbedu.kr/jbjue",
   "office:office.jbedu.kr/jbmje",
   "office:office.jbedu.kr/jbnwe",
   "office:office.jbedu.kr/jbsce",
   "office:office.jbedu.kr/jbwje",
   "office:office.jbedu.kr/jeonjuedu",
+  "office:www.cnbre.go.kr",
+  "office:www.cncae.go.kr",
   "office:www.cne.go.kr",
+  "office:www.cnhsed.go.kr",
+  "office:www.cnnse.go.kr",
+  "office:www.cnsce.go.kr",
   "office:www.djdbe.go.kr/home/main.do",
   "office:www.djdbe.go.kr/ssc/home/main.do",
   "office:www.dje.go.kr/main.do",
@@ -2112,45 +2132,6 @@
  "office_summary_sent": "2026-10-09",
  "started": "2026-10-09T11:33:24.687747+09:00",
  "found": [
-  {
-   "id": "site:55b5d9e30f4a00f6",
-   "kind": "unspecified",
-   "region": "충남",
-   "source": "부여교육지원청",
-   "title": "2026년 제2회 부여교육지원청 교육공무직원 최종합격자 발표와 신규채용 후보자 등록 공고.hwp 다운로드",
-   "url": "https://www.cnbye.go.kr/board/dl.action/91405b9788cf87a99641eb778d95e19e/2026%EB%85%84 %EC%A0%9C2%ED%9A%8C %EB%B6%80%EC%97%AC%EA%B5%90%EC%9C%A1%EC%A7%80%EC%9B%90%EC%B2%AD %EA%B5%90%EC%9C%A1%EA%B3%B5%EB%AC%B4%EC%A7%81%EC%9B%90 %EC%B5%9C%EC%A2%85%ED%95%A9%EA%B2%A9%EC%9E%90 %EB%B0%9C%ED%91%9C%EC%99%80 %EC%8B%A0%EA%B7%9C%EC%B1%84%EC%9A%A9 %ED%9B%84%EB%B3%B4%EC%9E%90 %EB%93%B1%EB%A1%9D %EA%B3%B5%EA%B3%A0.hwp?q=9f0a72642fac577e2289807a95c3398a95f9bbb245983b6bfbaa8c7d95ac4708223a9d41225f2202133257983fe856cb8ea7c5f85477700b7b4fc954ffad3568",
-   "seen": "2026-10-23",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "글을 열지 못함(HTTP 404) — 직접 확인",
-   "summary": {}
-  },
-  {
-   "id": "site:4b6800b6182d999b",
-   "kind": "unspecified",
-   "region": "충남",
-   "source": "부여교육지원청",
-   "title": "2026년 제2회 충청남도부여교육지원청 교육공무직원 채용 계획 공고외(1건).zip 다운로드",
-   "url": "https://www.cnbye.go.kr/board/dl.action/91405b9788cf87a99641eb778d95e19e/2026%EB%85%84 %EC%A0%9C2%ED%9A%8C %EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%EB%B6%80%EC%97%AC%EA%B5%90%EC%9C%A1%EC%A7%80%EC%9B%90%EC%B2%AD %EA%B5%90%EC%9C%A1%EA%B3%B5%EB%AC%B4%EC%A7%81%EC%9B%90 %EC%B1%84%EC%9A%A9 %EA%B3%84%ED%9A%8D %EA%B3%B5%EA%B3%A0%EC%99%B8%281%EA%B1%B4%29.zip?q=9f0a72642fac577e2289807a95c3398a95f9bbb245983b6bfbaa8c7d95ac47083180fabc571a521f18d76146b8b125161cd0d345697c13dc694f91af2026a444",
-   "seen": "2026-10-23",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "글을 열지 못함(HTTP 404) — 직접 확인",
-   "summary": {}
-  },
-  {
-   "id": "site:80bf77a1cdbcf9dc",
-   "kind": "unspecified",
-   "region": "충남",
-   "source": "서천교육지원청",
-   "title": "[긴급] 기산초등학교 교육공무직원(영양사) 결원 대체 인력 채용 공고",
-   "url": "https://www.cnsce.go.kr/board/read.do?boNo=44094&mId=88&boBaNo=38",
-   "seen": "2026-10-23",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "확인할 글이 많아 열어 보지 못함 — 직접 확인",
-   "summary": {}
-  },
   {
    "id": "site:0c8554ae6bf86098",
    "kind": "unspecified",
@@ -8767,7 +8748,64 @@
     "deadline": "2026-12-16",
     "line": "한일고등학교(사립) · ~12/16 접수"
    }
+  },
+  {
+   "id": "site:9c3cb89dc4514931",
+   "kind": "match",
+   "region": "대전",
+   "source": "대전광역시교육청",
+   "title": "11 26.12 채용공고 [긴급]대전호수초병설유치원 시간제 방과후전담사 대체근무(단축근로) 채용 공고 대전호수초병설유치원 육아단축근로 대체 교육공무직원을 채용하고자 공고합니다. 공고문을 참고해주시기 바랍니다.",
+   "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3369594&lev=0&s=dje&menuID=030202",
+   "seen": "2026-12-11",
+   "deadline": "2027-01-31",
+   "deadline_source": "text",
+   "note": "첨부 「2026학년도 유치원 교육공무직원(방과후과정 전담사) 시간제 대체인력 채용 공고.hwpx」에 기록관리",
+   "summary": {
+    "school": "대전광역시교육청",
+    "kind": "",
+    "count": null,
+    "deadline": "2027-01-31",
+    "line": "대전광역시교육청 · ~01/31 접수"
+   }
+  },
+  {
+   "id": "site:f7f474534913f15a",
+   "kind": "match",
+   "region": "충남",
+   "source": "충청남도교육청",
+   "title": "교육공무직원(늘봄실무사) 대체인력 기간제 채용",
+   "url": "https://www.cne.go.kr/boardCnts/view.do?boardID=704&boardSeq=2380283&lev=0&searchType=null&statusYN=W&page=1&s=cne&m=020201&opType=N",
+   "seen": "2026-12-11",
+   "deadline": "2026-12-24",
+   "deadline_source": "text",
+   "note": "첨부 「늘봄실무사 대체 인력 채용 공고.pdf」에 기록물관리",
+   "summary": {
+    "school": "청양교육지원청",
+    "kind": "",
+    "count": null,
+    "deadline": "2026-12-24",
+    "line": "청양교육지원청 · ~12/24 접수"
+   }
+  },
+  {
+   "id": "site:3189dc473514041e",
+   "kind": "match",
+   "region": "충남",
+   "source": "보령교육지원청",
+   "title": "[초등] [한내초]2026년도 교육공무직원(운동부지도자) 채용 공고",
+   "url": "https://www.cnbre.go.kr/board/read.do?boNo=47217&mId=31&boBaNo=10",
+   "seen": "2026-12-11",
+   "deadline": "2027-02-01",
+   "deadline_source": "text",
+   "note": "첨부 「2026년 교육공무직원(운동부지도자) 채용공고(안)_한내초등학교_최종.hwpx」에 기록물 관리",
+   "summary": {
+    "school": "충청남도교육청",
+    "kind": "",
+    "count": null,
+    "deadline": "2027-02-01",
+    "line": "충청남도교육청 · ~02/01 접수"
+   }
   }
  ],
- "last_error_alert": "2026-12-10T20:18:07.849265+09:00"
+ "last_error_alert": "2026-12-11T14:09:39.191267+09:00"
 }
