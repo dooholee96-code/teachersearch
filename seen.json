@@ -922,6 +922,8 @@
    "1175672"
   ],
   "school": [
+   "877f5335aaf56c14",
+   "0af2676229d5bb96",
    "76f2028735d1a7d2",
    "9828bc769f24a15e",
    "ece136a7267749e8",
@@ -1384,10 +1386,10 @@
   ]
  },
  "fails": {
-  "recruit": 13,
-  "preplan": 13,
-  "exam": 13,
-  "gosi": 13,
+  "recruit": 14,
+  "preplan": 14,
+  "exam": 14,
+  "gosi": 14,
   "office": 0,
   "school": 0
  },
@@ -1666,7 +1668,6 @@
   "office:www.djsbe.go.kr/ssc/home/main.do"
  ],
  "office_ok": [
-  "office:office.jbedu.kr/gce",
   "office:office.jbedu.kr/jbbae",
   "office:office.jbedu.kr/jbgje",
   "office:office.jbedu.kr/jbgse",
@@ -1680,12 +1681,6 @@
   "office:office.jbedu.kr/jbsce",
   "office:office.jbedu.kr/jbwje",
   "office:office.jbedu.kr/jeonjuedu",
-  "office:www.cnbre.go.kr",
-  "office:www.cncae.go.kr",
-  "office:www.cne.go.kr",
-  "office:www.cnhsed.go.kr",
-  "office:www.cnnse.go.kr",
-  "office:www.cnsce.go.kr",
   "office:www.djdbe.go.kr/home/main.do",
   "office:www.djdbe.go.kr/ssc/home/main.do",
   "office:www.dje.go.kr/main.do",
@@ -6061,6 +6056,19 @@
    "deadline": null,
    "deadline_source": "text",
    "note": "첨부 「WA_Situation.html?MenuCD=110」를 읽지 못함 — 직접 확인",
+   "summary": {}
+  },
+  {
+   "id": "site:877f5335aaf56c14",
+   "kind": "unspecified",
+   "region": "전북",
+   "source": "익산교육지원청",
+   "title": "2027. 전북특별자치도교육청유아교육진흥원 기간제교사 채용 계획(사전공개)",
+   "url": "https://office.jbedu.kr/jbise/M01040201/view/7015010.do",
+   "seen": "2026-12-11",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
    "summary": {}
   }
  ],
