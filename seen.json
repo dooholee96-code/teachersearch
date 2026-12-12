@@ -1386,10 +1386,10 @@
   ]
  },
  "fails": {
-  "recruit": 15,
-  "preplan": 15,
-  "exam": 15,
-  "gosi": 15,
+  "recruit": 16,
+  "preplan": 16,
+  "exam": 16,
+  "gosi": 16,
   "office": 0,
   "school": 0
  },
@@ -1682,7 +1682,12 @@
   "office:office.jbedu.kr/jbsce",
   "office:office.jbedu.kr/jbwje",
   "office:office.jbedu.kr/jeonjuedu",
+  "office:www.cnbre.go.kr",
+  "office:www.cncae.go.kr",
   "office:www.cne.go.kr",
+  "office:www.cnhsed.go.kr",
+  "office:www.cnnse.go.kr",
+  "office:www.cnsce.go.kr",
   "office:www.djdbe.go.kr/home/main.do",
   "office:www.djdbe.go.kr/ssc/home/main.do",
   "office:www.dje.go.kr/main.do",

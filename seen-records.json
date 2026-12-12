@@ -907,6 +907,8 @@
    "1175672"
   ],
   "school": [
+   "c9e12259bfb37fdf",
+   "d5abedb74474e1d2",
    "9c3cb89dc4514931",
    "f7f474534913f15a",
    "3e59604e36f0bcfa",
@@ -2060,11 +2062,11 @@
   ]
  },
  "fails": {
-  "recruit": 15,
-  "preplan": 15,
-  "govexam": 15,
-  "pubexam": 15,
-  "gosi": 15,
+  "recruit": 16,
+  "preplan": 16,
+  "govexam": 16,
+  "pubexam": 16,
+  "gosi": 16,
   "office": 0
  },
  "schools_scanned": [
@@ -2118,7 +2120,12 @@
   "office:office.jbedu.kr/jbsce",
   "office:office.jbedu.kr/jbwje",
   "office:office.jbedu.kr/jeonjuedu",
+  "office:www.cnbre.go.kr",
+  "office:www.cncae.go.kr",
   "office:www.cne.go.kr",
+  "office:www.cnhsed.go.kr",
+  "office:www.cnnse.go.kr",
+  "office:www.cnsce.go.kr",
   "office:www.djdbe.go.kr/home/main.do",
   "office:www.djdbe.go.kr/ssc/home/main.do",
   "office:www.dje.go.kr/main.do",
