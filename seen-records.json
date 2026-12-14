@@ -907,6 +907,9 @@
    "1175672"
   ],
   "school": [
+   "8a9841e046238854",
+   "31f99008fa56b906",
+   "8edda881fd34f35a",
    "c9e12259bfb37fdf",
    "d5abedb74474e1d2",
    "9c3cb89dc4514931",
@@ -2062,11 +2065,11 @@
   ]
  },
  "fails": {
-  "recruit": 18,
-  "preplan": 18,
-  "govexam": 18,
-  "pubexam": 18,
-  "gosi": 18,
+  "recruit": 19,
+  "preplan": 19,
+  "govexam": 19,
+  "pubexam": 19,
+  "gosi": 19,
   "office": 0
  },
  "schools_scanned": [
@@ -2130,19 +2133,6 @@
  "office_summary_sent": "2026-10-09",
  "started": "2026-10-09T11:33:24.687747+09:00",
  "found": [
-  {
-   "id": "site:0c8554ae6bf86098",
-   "kind": "unspecified",
-   "region": "충남",
-   "source": "청양교육지원청",
-   "title": "2026년 청양유치원 교육공무직원(시설관리원) 결원대체 채용 공고 다운로드",
-   "url": "https://www.cncyed.go.kr/board/dl.action/0678838afb77dd9a4bcc9f529ca529eb/2026%ED%95%99%EB%85%84%EB%8F%84 %EC%B2%AD%EC%96%91%EC%9C%A0%EC%B9%98%EC%9B%90 %EA%B5%90%EC%9C%A1%EA%B3%B5%EB%AC%B4%EC%A7%81%EC%9B%90%28%EC%8B%9C%EC%84%A4%EA%B4%80%EB%A6%AC%EC%9B%90%29 %EA%B2%B0%EC%9B%90%EB%8C%80%EC%B2%B4 %EC%B1%84%EC%9A%A9%EA%B3%84%ED%9A%8D %EB%B0%8F %EA%B3%B5%EA%B3%A0.hwp?q=db4a68aea5250468aa4812ff846f2636ab9b4f32b5103fc5d2136175d9582b9811c5b9b8e7a5647bbe274fca3864da94f966144afa6e806f0a037c255bccf74b",
-   "seen": "2026-10-23",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "확인할 글이 많아 열어 보지 못함 — 직접 확인",
-   "summary": {}
-  },
   {
    "id": "site:d4fe13c36d7f7f8a",
    "kind": "unspecified",
@@ -8803,7 +8793,26 @@
     "deadline": "2027-02-01",
     "line": "충청남도교육청 · ~02/01 접수"
    }
+  },
+  {
+   "id": "site:8edda881fd34f35a",
+   "kind": "match",
+   "region": "대전",
+   "source": "대전광역시교육청",
+   "title": "14 26.12 채용공고 유성초등학교 기간제 교육공무직원(영양사) 채용 공고 공고문을 반드시 읽어주세요",
+   "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3369667&lev=0&s=dje&menuID=030202",
+   "seen": "2026-12-14",
+   "deadline": "2027-07-29",
+   "deadline_source": "text",
+   "note": "첨부 「기간제 영양사 채용 공고.hwpx」에 기록관리",
+   "summary": {
+    "school": "대전광역시교육청",
+    "kind": "",
+    "count": null,
+    "deadline": "2027-07-29",
+    "line": "대전광역시교육청 · ~07/29 접수"
+   }
   }
  ],
- "last_error_alert": "2026-12-13T12:36:19.452015+09:00"
+ "last_error_alert": "2026-12-14T11:57:52.064305+09:00"
 }

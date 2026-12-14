@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:56+09:00",
+ "updated": "2026-12-14T11:46+09:00",
  "profile": "art",
  "title": "미술 티오",
  "icon": "🎨",
@@ -41,6 +41,20 @@
   "미술"
  ],
  "entries": [
+  {
+   "id": "site:f229b36cab636024",
+   "kind": "unspecified",
+   "region": "전북",
+   "source": "전주교육지원청",
+   "title": "2027학년도 동아리활동 강사 추가모집 재공고",
+   "url": "https://office.jbedu.kr/jeonjuedu/M01050902/view/7015350.do",
+   "seen": "2026-12-14",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
   {
    "id": "site:76f2028735d1a7d2",
    "kind": "unspecified",
@@ -566,48 +580,6 @@
    "alive": true
   },
   {
-   "id": "site:8e22ad239a0efbae",
-   "kind": "unspecified",
-   "region": "충남",
-   "source": "태안교육지원청",
-   "title": "★2026학년도 기간제교원 위탁채용 공고문.hwp 다운로드",
-   "url": "https://www.cntae.go.kr/board/dl.action/eb86d163dc4918ac4de5f2a498bc24b1/%E2%98%852026%ED%95%99%EB%85%84%EB%8F%84 %EA%B8%B0%EA%B0%84%EC%A0%9C%EA%B5%90%EC%9B%90 %EC%9C%84%ED%83%81%EC%B1%84%EC%9A%A9 %EA%B3%B5%EA%B3%A0%EB%AC%B8.hwp?q=142bc42c2df6dd5fedc39fed3b28250440bd4e9062f4fdf4b53193c7b2f3adc6e9300dee6b84c1e51a04252676164da1b2b16500b73fd0e914604c2b14da4699",
-   "seen": "2026-11-29",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "글을 열지 못함(HTTP 404) — 직접 확인",
-   "summary": {},
-   "alive": true
-  },
-  {
-   "id": "site:bd5d45643df1bb77",
-   "kind": "unspecified",
-   "region": "충남",
-   "source": "태안교육지원청",
-   "title": "★기간제교원 위탁채용 최종 합격자 공고문외(1건).zip 다운로드",
-   "url": "https://www.cntae.go.kr/board/dl.action/eb86d163dc4918ac4de5f2a498bc24b1/%E2%98%85%EA%B8%B0%EA%B0%84%EC%A0%9C%EA%B5%90%EC%9B%90 %EC%9C%84%ED%83%81%EC%B1%84%EC%9A%A9 %EC%B5%9C%EC%A2%85 %ED%95%A9%EA%B2%A9%EC%9E%90 %EA%B3%B5%EA%B3%A0%EB%AC%B8%EC%99%B8%281%EA%B1%B4%29.zip?q=142bc42c2df6dd5fedc39fed3b28250440bd4e9062f4fdf4b53193c7b2f3adc652cc0fc333ecd2a4b573303882f3449c9aad8c74171c372d934423f68dabea58",
-   "seen": "2026-11-29",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "글을 열지 못함(HTTP 404) — 직접 확인",
-   "summary": {},
-   "alive": true
-  },
-  {
-   "id": "site:90e53f965190c9b1",
-   "kind": "unspecified",
-   "region": "충남",
-   "source": "태안교육지원청",
-   "title": "★2026학년도 2차 기간제교원 위탁채용 재공고문.hwp 다운로드",
-   "url": "https://www.cntae.go.kr/board/dl.action/eb86d163dc4918ac4de5f2a498bc24b1/%E2%98%852026%ED%95%99%EB%85%84%EB%8F%84 2%EC%B0%A8 %EA%B8%B0%EA%B0%84%EC%A0%9C%EA%B5%90%EC%9B%90 %EC%9C%84%ED%83%81%EC%B1%84%EC%9A%A9 %EC%9E%AC%EA%B3%B5%EA%B3%A0%EB%AC%B8.hwp?q=142bc42c2df6dd5fedc39fed3b28250440bd4e9062f4fdf4b53193c7b2f3adc6ba299a202a0ed473a234d37c58dbb405bd590377e384a49cd61a5481b1715871",
-   "seen": "2026-11-29",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "글을 열지 못함(HTTP 404) — 직접 확인",
-   "summary": {},
-   "alive": true
-  },
-  {
    "id": "site:6b90930d3f516343",
    "kind": "match",
    "region": "전북",
@@ -812,52 +784,46 @@
    "alive": true
   },
   {
-   "id": "site:b9e9f39679daaae3",
-   "kind": "match",
+   "id": "site:8e22ad239a0efbae",
+   "kind": "unspecified",
    "region": "충남",
-   "source": "충청남도교육청",
-   "title": "충남예술고등학교 [2027학년도 미술과 실기 강사 채용] *접수 : 2026.11.12~12.10 (16시까지) *면접 및 실기전형일 : 2026.12.12(토) 세... 2026-11-12",
-   "url": "https://www.cne.go.kr/boardCnts/view.do?boardID=648&boardSeq=2378587&lev=0&searchType=null&statusYN=W&page=1&s=cne&m=020201&opType=N",
-   "seen": "2026-11-13",
-   "deadline": "2026-12-17",
-   "deadline_source": "text",
-   "note": "",
-   "summary": {
-    "school": "충남예술고등학교",
-    "kind": "공립",
-    "count": null,
-    "deadline": "2026-12-17",
-    "line": "충남예술고등학교(공립) · ~12/17 접수"
-   },
-   "alive": true
-  },
-  {
-   "id": "site:01666a2d9347e13a",
-   "kind": "exam",
-   "region": "충남",
-   "source": "충청남도교육청",
-   "title": "중등교원임용시험",
-   "url": "https://www.cne.go.kr/sub/info.do?m=010902&page=01060102&s=cne",
-   "seen": "2026-11-13",
+   "source": "태안교육지원청",
+   "title": "★2026학년도 기간제교원 위탁채용 공고문.hwp 다운로드",
+   "url": "https://www.cntae.go.kr/board/dl.action/eb86d163dc4918ac4de5f2a498bc24b1/%E2%98%852026%ED%95%99%EB%85%84%EB%8F%84 %EA%B8%B0%EA%B0%84%EC%A0%9C%EA%B5%90%EC%9B%90 %EC%9C%84%ED%83%81%EC%B1%84%EC%9A%A9 %EA%B3%B5%EA%B3%A0%EB%AC%B8.hwp?q=142bc42c2df6dd5fedc39fed3b28250440bd4e9062f4fdf4b53193c7b2f3adc6e9300dee6b84c1e51a04252676164da1b2b16500b73fd0e914604c2b14da4699",
+   "seen": "2026-11-29",
    "deadline": null,
    "deadline_source": "text",
-   "note": "",
+   "note": "글을 열지 못함(HTTP 404) — 직접 확인",
    "summary": {},
-   "alive": true
+   "alive": false
   },
   {
-   "id": "site:eb2a34ee62f3a695",
-   "kind": "exam",
-   "region": "대전",
-   "source": "대전광역시교육청",
-   "title": "2027학년도 대전광역시 중등학교 교사 임용후보자 선정경쟁시험 ...",
-   "url": "https://www.dje.go.kr/boardCnts/list.do?boardID=64&m=031701&s=dje",
-   "seen": "2026-11-13",
+   "id": "site:bd5d45643df1bb77",
+   "kind": "unspecified",
+   "region": "충남",
+   "source": "태안교육지원청",
+   "title": "★기간제교원 위탁채용 최종 합격자 공고문외(1건).zip 다운로드",
+   "url": "https://www.cntae.go.kr/board/dl.action/eb86d163dc4918ac4de5f2a498bc24b1/%E2%98%85%EA%B8%B0%EA%B0%84%EC%A0%9C%EA%B5%90%EC%9B%90 %EC%9C%84%ED%83%81%EC%B1%84%EC%9A%A9 %EC%B5%9C%EC%A2%85 %ED%95%A9%EA%B2%A9%EC%9E%90 %EA%B3%B5%EA%B3%A0%EB%AC%B8%EC%99%B8%281%EA%B1%B4%29.zip?q=142bc42c2df6dd5fedc39fed3b28250440bd4e9062f4fdf4b53193c7b2f3adc652cc0fc333ecd2a4b573303882f3449c9aad8c74171c372d934423f68dabea58",
+   "seen": "2026-11-29",
    "deadline": null,
    "deadline_source": "text",
-   "note": "",
+   "note": "글을 열지 못함(HTTP 404) — 직접 확인",
    "summary": {},
-   "alive": true
+   "alive": false
+  },
+  {
+   "id": "site:90e53f965190c9b1",
+   "kind": "unspecified",
+   "region": "충남",
+   "source": "태안교육지원청",
+   "title": "★2026학년도 2차 기간제교원 위탁채용 재공고문.hwp 다운로드",
+   "url": "https://www.cntae.go.kr/board/dl.action/eb86d163dc4918ac4de5f2a498bc24b1/%E2%98%852026%ED%95%99%EB%85%84%EB%8F%84 2%EC%B0%A8 %EA%B8%B0%EA%B0%84%EC%A0%9C%EA%B5%90%EC%9B%90 %EC%9C%84%ED%83%81%EC%B1%84%EC%9A%A9 %EC%9E%AC%EA%B3%B5%EA%B3%A0%EB%AC%B8.hwp?q=142bc42c2df6dd5fedc39fed3b28250440bd4e9062f4fdf4b53193c7b2f3adc6ba299a202a0ed473a234d37c58dbb405bd590377e384a49cd61a5481b1715871",
+   "seen": "2026-11-29",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "글을 열지 못함(HTTP 404) — 직접 확인",
+   "summary": {},
+   "alive": false
   },
   {
    "id": "site:23a5eeb4c10a0fac",
@@ -1552,6 +1518,40 @@
    "alive": false
   },
   {
+   "id": "site:b9e9f39679daaae3",
+   "kind": "match",
+   "region": "충남",
+   "source": "충청남도교육청",
+   "title": "충남예술고등학교 [2027학년도 미술과 실기 강사 채용] *접수 : 2026.11.12~12.10 (16시까지) *면접 및 실기전형일 : 2026.12.12(토) 세... 2026-11-12",
+   "url": "https://www.cne.go.kr/boardCnts/view.do?boardID=648&boardSeq=2378587&lev=0&searchType=null&statusYN=W&page=1&s=cne&m=020201&opType=N",
+   "seen": "2026-11-13",
+   "deadline": "2026-12-17",
+   "deadline_source": "text",
+   "note": "",
+   "summary": {
+    "school": "충남예술고등학교",
+    "kind": "공립",
+    "count": null,
+    "deadline": "2026-12-17",
+    "line": "충남예술고등학교(공립) · ~12/17 접수"
+   },
+   "alive": false
+  },
+  {
+   "id": "site:01666a2d9347e13a",
+   "kind": "exam",
+   "region": "충남",
+   "source": "충청남도교육청",
+   "title": "중등교원임용시험",
+   "url": "https://www.cne.go.kr/sub/info.do?m=010902&page=01060102&s=cne",
+   "seen": "2026-11-13",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "",
+   "summary": {},
+   "alive": false
+  },
+  {
    "id": "site:ddfcf0bf6890b938",
    "kind": "unspecified",
    "region": "충남",
@@ -1730,6 +1730,20 @@
    "deadline": null,
    "deadline_source": "text",
    "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": false
+  },
+  {
+   "id": "site:eb2a34ee62f3a695",
+   "kind": "exam",
+   "region": "대전",
+   "source": "대전광역시교육청",
+   "title": "2027학년도 대전광역시 중등학교 교사 임용후보자 선정경쟁시험 ...",
+   "url": "https://www.dje.go.kr/boardCnts/list.do?boardID=64&m=031701&s=dje",
+   "seen": "2026-11-13",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "",
    "summary": {},
    "alive": false
   },
@@ -4750,13 +4764,13 @@
   "❌ 중등임용시험 게시판: 주소 2개 모두 접속 실패(접속 안 됨)",
   "❌ 고시/공고: 주소 2개 모두 접속 실패(접속 안 됨)",
   "✅ 교육청·교육지원청 누리집: 34곳 중 20곳 확인 (채용 메뉴 16곳)",
-  "⏭ 사립 중·고 홈페이지: 오늘 이미 확인함"
+  "✅ 사립 중·고 홈페이지: 238곳 중 228곳 확인 (채용 메뉴 13곳)"
  ],
  "fails": {
-  "recruit": 18,
-  "preplan": 18,
-  "exam": 18,
-  "gosi": 18,
+  "recruit": 19,
+  "preplan": 19,
+  "exam": 19,
+  "gosi": 19,
   "office": 0,
   "school": 0
  }
