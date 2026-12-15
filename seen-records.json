@@ -907,6 +907,10 @@
    "1175672"
   ],
   "school": [
+   "e744951f30d78fcd",
+   "b057509a6324d4b3",
+   "c212839de628b4d0",
+   "b00711a71a3de8b6",
    "7a70b92ca3a3039b",
    "8a9841e046238854",
    "31f99008fa56b906",
@@ -2066,11 +2070,11 @@
   ]
  },
  "fails": {
-  "recruit": 20,
-  "preplan": 20,
-  "govexam": 20,
-  "pubexam": 20,
-  "gosi": 20,
+  "recruit": 21,
+  "preplan": 21,
+  "govexam": 21,
+  "pubexam": 21,
+  "gosi": 21,
   "office": 0
  },
  "schools_scanned": [
@@ -8815,5 +8819,5 @@
    }
   }
  ],
- "last_error_alert": "2026-12-14T11:57:52.064305+09:00"
+ "last_error_alert": "2026-12-15T18:12:17.640509+09:00"
 }

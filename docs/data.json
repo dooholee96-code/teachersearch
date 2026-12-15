@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:35+09:00",
+ "updated": "2026-12-15T18:00+09:00",
  "profile": "art",
  "title": "미술 티오",
  "icon": "🎨",
@@ -41,6 +41,34 @@
   "미술"
  ],
  "entries": [
+  {
+   "id": "site:8d20e936c109c893",
+   "kind": "unspecified",
+   "region": "전북",
+   "source": "군산교육지원청",
+   "title": "군산미성초 2027학년도 원도심학교 및 예술교육 학생동아리 프로그램 강사 모집 공고(1차)",
+   "url": "https://office.jbedu.kr/jbgse/M01040301/view/7017753.do",
+   "seen": "2026-12-15",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
+  {
+   "id": "site:f64bc9cfbca0109c",
+   "kind": "unspecified",
+   "region": "전북",
+   "source": "익산교육지원청",
+   "title": "2027학년도 창의적체험활동 동아리활동 협력수업 외부강사 모집 공고",
+   "url": "https://office.jbedu.kr/jbise/M01040201/view/7017437.do",
+   "seen": "2026-12-15",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
   {
    "id": "site:f229b36cab636024",
    "kind": "unspecified",
@@ -602,20 +630,6 @@
    "alive": true
   },
   {
-   "id": "site:081d26aeb2c8eb0a",
-   "kind": "unspecified",
-   "region": "전북",
-   "source": "군산교육지원청",
-   "title": "군산수송초 전일제강사 채용 공고",
-   "url": "https://office.jbedu.kr/jbgse/M01040301/view/6998669.do",
-   "seen": "2026-11-30",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
-   "summary": {},
-   "alive": true
-  },
-  {
    "id": "site:563aea2986e6a1f9",
    "kind": "match",
    "region": "전북",
@@ -838,6 +852,20 @@
     "line": "하였고(공립) · ~11/19 접수"
    },
    "alive": true
+  },
+  {
+   "id": "site:081d26aeb2c8eb0a",
+   "kind": "unspecified",
+   "region": "전북",
+   "source": "군산교육지원청",
+   "title": "군산수송초 전일제강사 채용 공고",
+   "url": "https://office.jbedu.kr/jbgse/M01040301/view/6998669.do",
+   "seen": "2026-11-30",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": false
   },
   {
    "id": "site:8e22ad239a0efbae",
@@ -4820,13 +4848,13 @@
   "❌ 중등임용시험 게시판: 주소 2개 모두 접속 실패(접속 안 됨)",
   "❌ 고시/공고: 주소 2개 모두 접속 실패(접속 안 됨)",
   "✅ 교육청·교육지원청 누리집: 34곳 중 20곳 확인 (채용 메뉴 16곳)",
-  "⏭ 사립 중·고 홈페이지: 오늘 이미 확인함"
+  "✅ 사립 중·고 홈페이지: 238곳 중 227곳 확인 (채용 메뉴 13곳)"
  ],
  "fails": {
-  "recruit": 20,
-  "preplan": 20,
-  "exam": 20,
-  "gosi": 20,
+  "recruit": 21,
+  "preplan": 21,
+  "exam": 21,
+  "gosi": 21,
   "office": 0,
   "school": 0
  }
