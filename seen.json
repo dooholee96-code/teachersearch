@@ -922,6 +922,8 @@
    "1175672"
   ],
   "school": [
+   "33d74a0bab295f4d",
+   "c5dcadd1ff737b00",
    "8d20e936c109c893",
    "f64bc9cfbca0109c",
    "d3580a593e77c733",
@@ -1394,10 +1396,10 @@
   ]
  },
  "fails": {
-  "recruit": 22,
-  "preplan": 22,
-  "exam": 22,
-  "gosi": 22,
+  "recruit": 23,
+  "preplan": 23,
+  "exam": 23,
+  "gosi": 23,
   "office": 0,
   "school": 0
  },
@@ -1690,7 +1692,12 @@
   "office:office.jbedu.kr/jbsce",
   "office:office.jbedu.kr/jbwje",
   "office:office.jbedu.kr/jeonjuedu",
+  "office:www.cnbre.go.kr",
+  "office:www.cncae.go.kr",
   "office:www.cne.go.kr",
+  "office:www.cnhsed.go.kr",
+  "office:www.cnnse.go.kr",
+  "office:www.cnsce.go.kr",
   "office:www.djdbe.go.kr/home/main.do",
   "office:www.djdbe.go.kr/ssc/home/main.do",
   "office:www.dje.go.kr/main.do",
@@ -6171,6 +6178,32 @@
    "deadline_source": "text",
    "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
    "summary": {}
+  },
+  {
+   "id": "site:33d74a0bab295f4d",
+   "kind": "unspecified",
+   "region": "전북",
+   "source": "군산교육지원청",
+   "title": "2027학년도 온동네 겨울채움 개인위탁 외부강사 공고",
+   "url": "https://office.jbedu.kr/jbgse/M01040301/view/7018044.do",
+   "seen": "2026-12-16",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {}
+  },
+  {
+   "id": "site:c5dcadd1ff737b00",
+   "kind": "unspecified",
+   "region": "충남",
+   "source": "천안교육지원청",
+   "title": "2027학년도 현악합주반 외부강사 채용 공고(천안월봉중)",
+   "url": "https://www.cncae.go.kr/main/board/view.do?boNo=63001614&baNo=2",
+   "seen": "2026-12-16",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {}
   }
  ],
  "schools": {
@@ -8087,5 +8120,5 @@
   "충남"
  ],
  "school_scan_date": "2026-12-16",
- "last_error_alert": "2026-12-15T18:00:42.007679+09:00"
+ "last_error_alert": "2026-12-16T14:19:05.421507+09:00"
 }

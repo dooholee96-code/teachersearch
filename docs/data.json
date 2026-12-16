@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:35+09:00",
+ "updated": "2026-12-16T14:19+09:00",
  "profile": "art",
  "title": "미술 티오",
  "icon": "🎨",
@@ -41,6 +41,34 @@
   "미술"
  ],
  "entries": [
+  {
+   "id": "site:33d74a0bab295f4d",
+   "kind": "unspecified",
+   "region": "전북",
+   "source": "군산교육지원청",
+   "title": "2027학년도 온동네 겨울채움 개인위탁 외부강사 공고",
+   "url": "https://office.jbedu.kr/jbgse/M01040301/view/7018044.do",
+   "seen": "2026-12-16",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
+  {
+   "id": "site:c5dcadd1ff737b00",
+   "kind": "unspecified",
+   "region": "충남",
+   "source": "천안교육지원청",
+   "title": "2027학년도 현악합주반 외부강사 채용 공고(천안월봉중)",
+   "url": "https://www.cncae.go.kr/main/board/view.do?boNo=63001614&baNo=2",
+   "seen": "2026-12-16",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
   {
    "id": "site:8d20e936c109c893",
    "kind": "unspecified",
@@ -4847,14 +4875,14 @@
   "❌ 채용계획 사전공개: 주소 3개 모두 접속 실패(접속 안 됨)",
   "❌ 중등임용시험 게시판: 주소 2개 모두 접속 실패(접속 안 됨)",
   "❌ 고시/공고: 주소 2개 모두 접속 실패(접속 안 됨)",
-  "✅ 교육청·교육지원청 누리집: 34곳 중 20곳 확인 (채용 메뉴 16곳)",
-  "✅ 사립 중·고 홈페이지: 238곳 중 229곳 확인 (채용 메뉴 13곳)"
+  "✅ 교육청·교육지원청 누리집: 34곳 중 25곳 확인 (채용 메뉴 19곳)",
+  "⏭ 사립 중·고 홈페이지: 오늘 이미 확인함"
  ],
  "fails": {
-  "recruit": 22,
-  "preplan": 22,
-  "exam": 22,
-  "gosi": 22,
+  "recruit": 23,
+  "preplan": 23,
+  "exam": 23,
+  "gosi": 23,
   "office": 0,
   "school": 0
  }
