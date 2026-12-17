@@ -907,6 +907,8 @@
    "1175672"
   ],
   "school": [
+   "7b3b495e9be392a3",
+   "e5888550db7e18d4",
    "95488a28e1454f70",
    "60f548506e71a74f",
    "36b131128b82e260",
@@ -2081,12 +2083,12 @@
   ]
  },
  "fails": {
-  "recruit": 26,
-  "preplan": 26,
-  "govexam": 26,
-  "pubexam": 26,
-  "gosi": 26,
-  "office": 1
+  "recruit": 27,
+  "preplan": 27,
+  "govexam": 27,
+  "pubexam": 27,
+  "gosi": 27,
+  "office": 0
  },
  "schools_scanned": [
   "office:office.jbedu.kr/gce",
@@ -2125,6 +2127,21 @@
   "office:www.djsbe.go.kr/ssc/home/main.do"
  ],
  "office_ok": [
+  "office:office.jbedu.kr/gce",
+  "office:office.jbedu.kr/jbbae",
+  "office:office.jbedu.kr/jbgje",
+  "office:office.jbedu.kr/jbgse",
+  "office:office.jbedu.kr/jbime",
+  "office:office.jbedu.kr/jbise",
+  "office:office.jbedu.kr/jbjae",
+  "office:office.jbedu.kr/jbjse",
+  "office:office.jbedu.kr/jbjue",
+  "office:office.jbedu.kr/jbmje",
+  "office:office.jbedu.kr/jbnwe",
+  "office:office.jbedu.kr/jbsce",
+  "office:office.jbedu.kr/jbwje",
+  "office:office.jbedu.kr/jeonjuedu",
+  "office:www.cne.go.kr",
   "office:www.djdbe.go.kr/home/main.do",
   "office:www.djdbe.go.kr/ssc/home/main.do",
   "office:www.dje.go.kr/main.do",
@@ -8815,5 +8832,5 @@
    }
   }
  ],
- "last_error_alert": "2026-12-17T05:41:45.547868+09:00"
+ "last_error_alert": "2026-12-18T02:30:43.515014+09:00"
 }

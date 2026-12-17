@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:07+09:00",
+ "updated": "2026-12-18T02:24+09:00",
  "profile": "art",
  "title": "미술 티오",
  "icon": "🎨",
@@ -41,6 +41,54 @@
   "미술"
  ],
  "entries": [
+  {
+   "id": "site:ae6178c538c2039b",
+   "kind": "unspecified",
+   "region": "전북",
+   "source": "군산교육지원청",
+   "title": "2027. 동아리활동(태권도, 피아노) 개인위탁 외부강사 모집 공고(나포초)",
+   "url": "https://office.jbedu.kr/jbgse/M01040301/view/7019449.do",
+   "seen": "2026-12-18",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
+  {
+   "id": "site:0e8246da475a250f",
+   "kind": "match",
+   "region": "전북",
+   "source": "익산교육지원청",
+   "title": "2027학년도 이일여자고등학교 기간제 교원 채용 공고",
+   "url": "https://office.jbedu.kr/jbise/M01040201/view/7019388.do",
+   "seen": "2026-12-18",
+   "deadline": "2028-02-29",
+   "deadline_source": "text",
+   "note": "첨부 「미경력확인서.hwpx」에 미술",
+   "summary": {
+    "school": "이일여자고등학교",
+    "kind": "사립",
+    "count": null,
+    "deadline": "2028-02-29",
+    "line": "이일여자고등학교(사립) · ~02/29 접수"
+   },
+   "alive": true
+  },
+  {
+   "id": "site:a55157d784dd8b46",
+   "kind": "unspecified",
+   "region": "전북",
+   "source": "부안교육지원청",
+   "title": "2026학년도 방학 중 늘봄학교 프로그램 외부강사(전래놀이) 모집 공고",
+   "url": "https://office.jbedu.kr/jbbae/M01070801/view/7020475.do",
+   "seen": "2026-12-18",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
   {
    "id": "site:33d74a0bab295f4d",
    "kind": "unspecified",
@@ -500,48 +548,6 @@
    "alive": true
   },
   {
-   "id": "site:bd2c46e9ee5e7e8b",
-   "kind": "unspecified",
-   "region": "대전",
-   "source": "대전광역시교육청",
-   "title": "03 26.12 채용공고 한밭교육박물관 기간제 당직실무사 채용 공고 1. 접수기간: 2026. 12. 9.(수) 9:00 ~ 12. 11.(금) 17:00 ※ 접수 마감일(12. 11.) 17:00까지 접수장소 도착분에 한함",
-   "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3368798&lev=0&s=dje&menuID=030202",
-   "seen": "2026-12-03",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
-   "summary": {},
-   "alive": true
-  },
-  {
-   "id": "site:d1e48055ef979979",
-   "kind": "unspecified",
-   "region": "대전",
-   "source": "대전광역시교육청",
-   "title": "03 26.12 채용공고 2027년 한밭교육박물관 교육프로그램 운영 강사 공개 모집 계획 공고 2027년 한밭교육박물관 교육프로그램 운영 강사 공개 모집 계획을 붙임과 같이 공고하니 많은 지원 바랍니다.",
-   "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3368671&lev=0&s=dje&menuID=030202",
-   "seen": "2026-12-03",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "글을 열지 못함(HTTP 409) — 직접 확인",
-   "summary": {},
-   "alive": true
-  },
-  {
-   "id": "site:e3a3106e5cfea3d7",
-   "kind": "unspecified",
-   "region": "대전",
-   "source": "대전광역시교육청",
-   "title": "03 26.12 채용공고 2027년 한밭교육박물관 단시간 기간제근로자(주말개관업무보조원) 채용 공고 2027년 한밭교육박물관 단시간 기간제근로자(주말개관업무보조원) 채용 계획을 붙임과 같이 공고하니 많은 지원 바랍니다.",
-   "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3368667&lev=0&s=dje&menuID=030202",
-   "seen": "2026-12-03",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
-   "summary": {},
-   "alive": true
-  },
-  {
    "id": "site:1f3c703347cab1fc",
    "kind": "match",
    "region": "전북",
@@ -834,24 +840,46 @@
    "alive": true
   },
   {
-   "id": "site:bb85af089fa3dc1e",
-   "kind": "match",
-   "region": "전북",
-   "source": "군산교육지원청",
-   "title": "군산수송초 기간제교원 채용 공고",
-   "url": "https://office.jbedu.kr/jbgse/M01040301/view/6984642.do",
-   "seen": "2026-11-17",
-   "deadline": "2026-11-19",
+   "id": "site:bd2c46e9ee5e7e8b",
+   "kind": "unspecified",
+   "region": "대전",
+   "source": "대전광역시교육청",
+   "title": "03 26.12 채용공고 한밭교육박물관 기간제 당직실무사 채용 공고 1. 접수기간: 2026. 12. 9.(수) 9:00 ~ 12. 11.(금) 17:00 ※ 접수 마감일(12. 11.) 17:00까지 접수장소 도착분에 한함",
+   "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3368798&lev=0&s=dje&menuID=030202",
+   "seen": "2026-12-03",
+   "deadline": null,
    "deadline_source": "text",
-   "note": "첨부 「2026 계약제교원(기간제교사) 채용공고(1차).hwpx」에 미술",
-   "summary": {
-    "school": "하였고",
-    "kind": "공립",
-    "count": null,
-    "deadline": "2026-11-19",
-    "line": "하였고(공립) · ~11/19 접수"
-   },
-   "alive": true
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": false
+  },
+  {
+   "id": "site:d1e48055ef979979",
+   "kind": "unspecified",
+   "region": "대전",
+   "source": "대전광역시교육청",
+   "title": "03 26.12 채용공고 2027년 한밭교육박물관 교육프로그램 운영 강사 공개 모집 계획 공고 2027년 한밭교육박물관 교육프로그램 운영 강사 공개 모집 계획을 붙임과 같이 공고하니 많은 지원 바랍니다.",
+   "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3368671&lev=0&s=dje&menuID=030202",
+   "seen": "2026-12-03",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "글을 열지 못함(HTTP 409) — 직접 확인",
+   "summary": {},
+   "alive": false
+  },
+  {
+   "id": "site:e3a3106e5cfea3d7",
+   "kind": "unspecified",
+   "region": "대전",
+   "source": "대전광역시교육청",
+   "title": "03 26.12 채용공고 2027년 한밭교육박물관 단시간 기간제근로자(주말개관업무보조원) 채용 공고 2027년 한밭교육박물관 단시간 기간제근로자(주말개관업무보조원) 채용 계획을 붙임과 같이 공고하니 많은 지원 바랍니다.",
+   "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3368667&lev=0&s=dje&menuID=030202",
+   "seen": "2026-12-03",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": false
   },
   {
    "id": "site:8c90def78abfceef",
@@ -1319,6 +1347,26 @@
    "deadline_source": "text",
    "note": "글을 열지 못함(HTTP 404) — 직접 확인",
    "summary": {},
+   "alive": false
+  },
+  {
+   "id": "site:bb85af089fa3dc1e",
+   "kind": "match",
+   "region": "전북",
+   "source": "군산교육지원청",
+   "title": "군산수송초 기간제교원 채용 공고",
+   "url": "https://office.jbedu.kr/jbgse/M01040301/view/6984642.do",
+   "seen": "2026-11-17",
+   "deadline": "2026-11-19",
+   "deadline_source": "text",
+   "note": "첨부 「2026 계약제교원(기간제교사) 채용공고(1차).hwpx」에 미술",
+   "summary": {
+    "school": "하였고",
+    "kind": "공립",
+    "count": null,
+    "deadline": "2026-11-19",
+    "line": "하였고(공립) · ~11/19 접수"
+   },
    "alive": false
   },
   {
@@ -4871,19 +4919,19 @@
   }
  ],
  "status": [
-  "❌ 기간제 채용공고: 주소 3개 모두 접속 실패(시간 초과)",
-  "❌ 채용계획 사전공개: 주소 3개 모두 접속 실패(시간 초과)",
-  "❌ 중등임용시험 게시판: 주소 2개 모두 접속 실패(시간 초과)",
-  "❌ 고시/공고: 주소 2개 모두 접속 실패(시간 초과)",
-  "❌ 교육청·교육지원청 누리집: 34곳 중 5곳 확인 (채용 메뉴 1곳) — 절반 넘게 접속 실패",
-  "⏭ 사립 중·고 홈페이지: 오늘 이미 확인함"
+  "❌ 기간제 채용공고: 주소 3개 모두 접속 실패(접속 안 됨)",
+  "❌ 채용계획 사전공개: 주소 3개 모두 접속 실패(접속 안 됨)",
+  "❌ 중등임용시험 게시판: 주소 2개 모두 접속 실패(접속 안 됨)",
+  "❌ 고시/공고: 주소 2개 모두 접속 실패(접속 안 됨)",
+  "✅ 교육청·교육지원청 누리집: 34곳 중 20곳 확인 (채용 메뉴 16곳)",
+  "✅ 사립 중·고 홈페이지: 238곳 중 237곳 확인 (채용 메뉴 13곳)"
  ],
  "fails": {
-  "recruit": 26,
-  "preplan": 26,
-  "exam": 26,
-  "gosi": 26,
-  "office": 1,
+  "recruit": 27,
+  "preplan": 27,
+  "exam": 27,
+  "gosi": 27,
+  "office": 0,
   "school": 0
  }
 }
