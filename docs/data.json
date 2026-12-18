@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:24+09:00",
+ "updated": "2026-12-18T11:00+09:00",
  "profile": "art",
  "title": "미술 티오",
  "icon": "🎨",
@@ -82,6 +82,20 @@
    "source": "부안교육지원청",
    "title": "2026학년도 방학 중 늘봄학교 프로그램 외부강사(전래놀이) 모집 공고",
    "url": "https://office.jbedu.kr/jbbae/M01070801/view/7020475.do",
+   "seen": "2026-12-18",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
+  {
+   "id": "site:08d05c42f68b6e39",
+   "kind": "unspecified",
+   "region": "전북",
+   "source": "전주교육지원청",
+   "title": "2027학년도 창체동아리활동 강사 2차 추가 모집 재공고",
+   "url": "https://office.jbedu.kr/jeonjuedu/M01050902/view/7020693.do",
    "seen": "2026-12-18",
    "deadline": null,
    "deadline_source": "text",
@@ -4924,13 +4938,13 @@
   "❌ 중등임용시험 게시판: 주소 2개 모두 접속 실패(접속 안 됨)",
   "❌ 고시/공고: 주소 2개 모두 접속 실패(접속 안 됨)",
   "✅ 교육청·교육지원청 누리집: 34곳 중 20곳 확인 (채용 메뉴 16곳)",
-  "✅ 사립 중·고 홈페이지: 238곳 중 237곳 확인 (채용 메뉴 13곳)"
+  "⏭ 사립 중·고 홈페이지: 오늘 이미 확인함"
  ],
  "fails": {
-  "recruit": 27,
-  "preplan": 27,
-  "exam": 27,
-  "gosi": 27,
+  "recruit": 28,
+  "preplan": 28,
+  "exam": 28,
+  "gosi": 28,
   "office": 0,
   "school": 0
  }

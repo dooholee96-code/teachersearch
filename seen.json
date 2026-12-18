@@ -922,6 +922,7 @@
    "1175672"
   ],
   "school": [
+   "08d05c42f68b6e39",
    "ae6178c538c2039b",
    "0e8246da475a250f",
    "8d50361aa3ec1ed9",
@@ -1401,10 +1402,10 @@
   ]
  },
  "fails": {
-  "recruit": 27,
-  "preplan": 27,
-  "exam": 27,
-  "gosi": 27,
+  "recruit": 28,
+  "preplan": 28,
+  "exam": 28,
+  "gosi": 28,
   "office": 0,
   "school": 0
  },
@@ -6244,6 +6245,19 @@
    "source": "부안교육지원청",
    "title": "2026학년도 방학 중 늘봄학교 프로그램 외부강사(전래놀이) 모집 공고",
    "url": "https://office.jbedu.kr/jbbae/M01070801/view/7020475.do",
+   "seen": "2026-12-18",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {}
+  },
+  {
+   "id": "site:08d05c42f68b6e39",
+   "kind": "unspecified",
+   "region": "전북",
+   "source": "전주교육지원청",
+   "title": "2027학년도 창체동아리활동 강사 2차 추가 모집 재공고",
+   "url": "https://office.jbedu.kr/jeonjuedu/M01050902/view/7020693.do",
    "seen": "2026-12-18",
    "deadline": null,
    "deadline_source": "text",
