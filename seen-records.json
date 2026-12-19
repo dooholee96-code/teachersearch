@@ -2084,11 +2084,11 @@
   ]
  },
  "fails": {
-  "recruit": 29,
-  "preplan": 29,
-  "govexam": 29,
-  "pubexam": 29,
-  "gosi": 29,
+  "recruit": 30,
+  "preplan": 30,
+  "govexam": 30,
+  "pubexam": 30,
+  "gosi": 30,
   "office": 0
  },
  "schools_scanned": [
