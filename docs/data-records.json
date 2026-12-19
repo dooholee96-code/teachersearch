@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:02+09:00",
+ "updated": "2026-12-20T01:17+09:00",
  "profile": "records",
  "title": "기록연구사 티오",
  "icon": "📋",
@@ -41,6 +41,26 @@
   "기록관 "
  ],
  "entries": [
+  {
+   "id": "site:a24695d8c1ceeff7",
+   "kind": "match",
+   "region": "충남",
+   "source": "보령교육지원청",
+   "title": "[초등] [한내초]2026년도 교육공무직원(운동부지도자) 채용 재공고",
+   "url": "https://www.cnbre.go.kr/board/read.do?boNo=47238&mId=31&boBaNo=10",
+   "seen": "2026-12-20",
+   "deadline": "2027-01-12",
+   "deadline_source": "text",
+   "note": "첨부 「2026년 교육공무직원(운동부지도자) 채용 재공고(안)_한내초등학교.hwpx」에 기록물 관리",
+   "summary": {
+    "school": "충청남도교육청",
+    "kind": "",
+    "count": null,
+    "deadline": "2027-01-12",
+    "line": "충청남도교육청 · ~01/12 접수"
+   },
+   "alive": true
+  },
   {
    "id": "site:8edda881fd34f35a",
    "kind": "match",
@@ -6942,20 +6962,6 @@
    "alive": false
   },
   {
-   "id": "site:d4fe13c36d7f7f8a",
-   "kind": "unspecified",
-   "region": "충남",
-   "source": "청양교육지원청",
-   "title": "2026학년도 교육공무직원(조리실무사) 결원대체 기간제인력 채용 공고 다운로드",
-   "url": "https://www.cncyed.go.kr/board/dl.action/0678838afb77dd9a4bcc9f529ca529eb/2026%ED%95%99%EB%85%84%EB%8F%84 %EC%B2%AD%EC%96%91%EC%A4%91%ED%95%99%EA%B5%90 %EA%B5%90%EC%9C%A1%EA%B3%B5%EB%AC%B4%EC%A7%81%EC%9B%90%28%EC%A1%B0%EB%A6%AC%EC%8B%A4%EB%AC%B4%EC%82%AC%29 %EA%B2%B0%EC%9B%90%EB%8C%80%EC%B2%B4 %EA%B8%B0%EA%B0%84%EC%A0%9C%EC%9D%B8%EB%A0%A5 %EC%B1%84%EC%9A%A9 %EA%B3%B5%EA%B3%A0.hwp?q=db4a68aea5250468aa4812ff846f2636ab9b4f32b5103fc5d2136175d9582b98e16d13213714db70726cade40f796dda55b86c8a9dfd04a9475bb4f218c64963",
-   "seen": "2026-10-23",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "확인할 글이 많아 열어 보지 못함 — 직접 확인",
-   "summary": {},
-   "alive": false
-  },
-  {
    "id": "site:5b459dceee0bc6cc",
    "kind": "unspecified",
    "region": "충남",
@@ -7228,14 +7234,14 @@
   "❌ 지방공무원시험 게시판: 주소 2개 모두 접속 실패(접속 안 됨)",
   "❌ 교육공무직 채용시험 게시판: 주소 2개 모두 접속 실패(접속 안 됨)",
   "❌ 고시/공고: 주소 2개 모두 접속 실패(접속 안 됨)",
-  "✅ 교육청·교육지원청 누리집: 34곳 중 20곳 확인 (채용 메뉴 16곳)"
+  "✅ 교육청·교육지원청 누리집: 34곳 중 25곳 확인 (채용 메뉴 19곳)"
  ],
  "fails": {
-  "recruit": 30,
-  "preplan": 30,
-  "govexam": 30,
-  "pubexam": 30,
-  "gosi": 30,
+  "recruit": 31,
+  "preplan": 31,
+  "govexam": 31,
+  "pubexam": 31,
+  "gosi": 31,
   "office": 0
  }
 }
