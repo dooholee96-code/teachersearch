@@ -2085,11 +2085,11 @@
   ]
  },
  "fails": {
-  "recruit": 32,
-  "preplan": 32,
-  "govexam": 32,
-  "pubexam": 32,
-  "gosi": 32,
+  "recruit": 33,
+  "preplan": 33,
+  "govexam": 33,
+  "pubexam": 33,
+  "gosi": 33,
   "office": 0
  },
  "schools_scanned": [
@@ -2143,7 +2143,12 @@
   "office:office.jbedu.kr/jbsce",
   "office:office.jbedu.kr/jbwje",
   "office:office.jbedu.kr/jeonjuedu",
+  "office:www.cnbre.go.kr",
+  "office:www.cncae.go.kr",
   "office:www.cne.go.kr",
+  "office:www.cnhsed.go.kr",
+  "office:www.cnnse.go.kr",
+  "office:www.cnsce.go.kr",
   "office:www.djdbe.go.kr/home/main.do",
   "office:www.djdbe.go.kr/ssc/home/main.do",
   "office:www.dje.go.kr/main.do",
@@ -8840,5 +8845,5 @@
    }
   }
  ],
- "last_error_alert": "2026-12-20T01:17:19.898090+09:00"
+ "last_error_alert": "2026-12-21T01:37:25.184659+09:00"
 }
