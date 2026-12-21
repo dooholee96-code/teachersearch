@@ -922,6 +922,8 @@
    "1175672"
   ],
   "school": [
+   "0864f08d132dae62",
+   "55261d12fbf641d4",
    "9ed68879c82a9fb4",
    "d82206fd790ca228",
    "3ce4355f3f988dc1",
@@ -1408,10 +1410,10 @@
   ]
  },
  "fails": {
-  "recruit": 33,
-  "preplan": 33,
-  "exam": 33,
-  "gosi": 33,
+  "recruit": 34,
+  "preplan": 34,
+  "exam": 34,
+  "gosi": 34,
   "office": 0,
   "school": 0
  },
@@ -1704,12 +1706,7 @@
   "office:office.jbedu.kr/jbsce",
   "office:office.jbedu.kr/jbwje",
   "office:office.jbedu.kr/jeonjuedu",
-  "office:www.cnbre.go.kr",
-  "office:www.cncae.go.kr",
   "office:www.cne.go.kr",
-  "office:www.cnhsed.go.kr",
-  "office:www.cnnse.go.kr",
-  "office:www.cnsce.go.kr",
   "office:www.djdbe.go.kr/home/main.do",
   "office:www.djdbe.go.kr/ssc/home/main.do",
   "office:www.dje.go.kr/main.do",
@@ -6352,6 +6349,25 @@
    "deadline_source": "text",
    "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
    "summary": {}
+  },
+  {
+   "id": "site:55261d12fbf641d4",
+   "kind": "match",
+   "region": "전북",
+   "source": "군산교육지원청",
+   "title": "2027학년도 군산제일중학교 기간제교사 채용 공고",
+   "url": "https://office.jbedu.kr/jbgse/M01040301/view/7022158.do",
+   "seen": "2026-12-21",
+   "deadline": "2026-12-23",
+   "deadline_source": "text",
+   "note": "첨부 「2027학년도 군산제일중학교 기간제교원 채용 공고(1차).hwpx」에 미술",
+   "summary": {
+    "school": "군산제일중학교",
+    "kind": "사립",
+    "count": null,
+    "deadline": "2026-12-23",
+    "line": "군산제일중학교(사립) · ~12/23 접수"
+   }
   }
  ],
  "schools": {
