@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T05:42+09:00",
+ "updated": "2026-12-22T12:50+09:00",
  "profile": "records",
  "title": "기록연구사 티오",
  "icon": "📋",
@@ -41,6 +41,26 @@
   "기록관 "
  ],
  "entries": [
+  {
+   "id": "site:1226865c324d4727",
+   "kind": "match",
+   "region": "대전",
+   "source": "대전광역시교육청",
+   "title": "22 26.12 채용공고 2027년 문지초등학교 기간제 교육공무직원(과학·전산실무사) 채용 공고",
+   "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3370256&lev=0&s=dje&menuID=030202",
+   "seen": "2026-12-22",
+   "deadline": "2027-06-30",
+   "deadline_source": "text",
+   "note": "첨부 「2027년 기간제 교육공무직원(과학·전산실무사) 채용 공고문.hwpx」에 기록관리",
+   "summary": {
+    "school": "대전광역시교육청",
+    "kind": "",
+    "count": null,
+    "deadline": "2027-06-30",
+    "line": "대전광역시교육청 · ~06/30 접수"
+   },
+   "alive": true
+  },
   {
    "id": "site:a24695d8c1ceeff7",
    "kind": "match",
@@ -6962,20 +6982,6 @@
    "alive": false
   },
   {
-   "id": "site:5b459dceee0bc6cc",
-   "kind": "unspecified",
-   "region": "충남",
-   "source": "청양교육지원청",
-   "title": "(가남초)2026년 9월 1일자 교육공무직(환경실무원) 채용 재공고 다운로드",
-   "url": "https://www.cncyed.go.kr/board/dl.action/0678838afb77dd9a4bcc9f529ca529eb/%EA%B0%80%EB%82%A8%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90 %EA%B5%90%EC%9C%A1%EA%B3%B5%EB%AC%B4%EC%A7%81%EC%9B%90%28%ED%99%98%EA%B2%BD%EC%8B%A4%EB%AC%B4%EC%9B%90%29 %EC%B1%84%EC%9A%A9 %EC%9E%AC%EA%B3%B5%EA%B3%A0.hwp?q=db4a68aea5250468aa4812ff846f2636ab9b4f32b5103fc5d2136175d9582b98dc4681ec1a2b37218828a11d164a7cb835a118b385f6a88112ca1657aee16deb",
-   "seen": "2026-10-23",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "확인할 글이 많아 열어 보지 못함 — 직접 확인",
-   "summary": {},
-   "alive": false
-  },
-  {
    "id": "site:02ce69ef03237e4d",
    "kind": "unspecified",
    "region": "충남",
@@ -7234,14 +7240,14 @@
   "❌ 지방공무원시험 게시판: 주소 2개 모두 접속 실패(접속 안 됨)",
   "❌ 교육공무직 채용시험 게시판: 주소 2개 모두 접속 실패(접속 안 됨)",
   "❌ 고시/공고: 주소 2개 모두 접속 실패(접속 안 됨)",
-  "✅ 교육청·교육지원청 누리집: 34곳 중 20곳 확인 (채용 메뉴 16곳)"
+  "✅ 교육청·교육지원청 누리집: 34곳 중 11곳 확인 (채용 메뉴 7곳)"
  ],
  "fails": {
-  "recruit": 35,
-  "preplan": 35,
-  "govexam": 35,
-  "pubexam": 35,
-  "gosi": 35,
+  "recruit": 36,
+  "preplan": 36,
+  "govexam": 36,
+  "pubexam": 36,
+  "gosi": 36,
   "office": 0
  }
 }
