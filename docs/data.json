@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:12+09:00",
+ "updated": "2026-12-24T03:19+09:00",
  "profile": "art",
  "title": "미술 티오",
  "icon": "🎨",
@@ -534,20 +534,6 @@
    "alive": true
   },
   {
-   "id": "site:586522f4e452e061",
-   "kind": "unspecified",
-   "region": "전북",
-   "source": "전주교육지원청",
-   "title": "2027학년도 클나무 재능키움 프로젝트 전문강사 모집(영상제작)",
-   "url": "https://office.jbedu.kr/jeonjuedu/M01050901/view/7011863.do",
-   "seen": "2026-12-09",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
-   "summary": {},
-   "alive": true
-  },
-  {
    "id": "site:675f548fee3d3ce2",
    "kind": "match",
    "region": "대전",
@@ -822,6 +808,20 @@
     "line": "한국마사고등학교(사립) · ~11/26 접수"
    },
    "alive": true
+  },
+  {
+   "id": "site:586522f4e452e061",
+   "kind": "unspecified",
+   "region": "전북",
+   "source": "전주교육지원청",
+   "title": "2027학년도 클나무 재능키움 프로젝트 전문강사 모집(영상제작)",
+   "url": "https://office.jbedu.kr/jeonjuedu/M01050901/view/7011863.do",
+   "seen": "2026-12-09",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": false
   },
   {
    "id": "site:5afbda78e737b903",
@@ -5158,13 +5158,13 @@
   "❌ 중등임용시험 게시판: 주소 2개 모두 접속 실패(접속 안 됨)",
   "❌ 고시/공고: 주소 2개 모두 접속 실패(접속 안 됨)",
   "✅ 교육청·교육지원청 누리집: 34곳 중 20곳 확인 (채용 메뉴 16곳)",
-  "⏭ 사립 중·고 홈페이지: 오늘 이미 확인함"
+  "✅ 사립 중·고 홈페이지: 238곳 중 229곳 확인 (채용 메뉴 12곳)"
  ],
  "fails": {
-  "recruit": 38,
-  "preplan": 38,
-  "exam": 38,
-  "gosi": 38,
+  "recruit": 39,
+  "preplan": 39,
+  "exam": 39,
+  "gosi": 39,
   "office": 0,
   "school": 0
  }
