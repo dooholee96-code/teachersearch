@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:05+09:00",
+ "updated": "2026-12-25T02:59+09:00",
  "profile": "art",
  "title": "미술 티오",
  "icon": "🎨",
@@ -560,34 +560,6 @@
    "alive": true
   },
   {
-   "id": "site:5b1f9522e5c039ca",
-   "kind": "unspecified",
-   "region": "전북",
-   "source": "군산교육지원청",
-   "title": "2026학년도 늘봄학교 프로그램 개인위탁 외부강사 모집 공고",
-   "url": "https://office.jbedu.kr/jbgse/M01040301/view/7013051.do",
-   "seen": "2026-12-10",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
-   "summary": {},
-   "alive": true
-  },
-  {
-   "id": "site:fdb842a2dee23c19",
-   "kind": "unspecified",
-   "region": "전북",
-   "source": "익산교육지원청",
-   "title": "2027학년도 학생 예술동아리 강사 채용 공고",
-   "url": "https://office.jbedu.kr/jbise/M01040201/view/7012468.do",
-   "seen": "2026-12-10",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
-   "summary": {},
-   "alive": true
-  },
-  {
    "id": "site:675f548fee3d3ce2",
    "kind": "match",
    "region": "대전",
@@ -796,72 +768,32 @@
    "alive": true
   },
   {
-   "id": "site:75af61a8bb30a77e",
-   "kind": "exam",
-   "region": "충남",
-   "source": "충청남도교육청",
-   "title": "충남교육청, 중등교사 임용시험(제1차) 시험 장소 및 유의 사항 공고 2026.11.23",
-   "url": "http://news.cne.go.kr/news/view.do?s=news&m=0103&bbs_id=S2N1&bbs_seq=829828",
-   "seen": "2026-11-24",
+   "id": "site:5b1f9522e5c039ca",
+   "kind": "unspecified",
+   "region": "전북",
+   "source": "군산교육지원청",
+   "title": "2026학년도 늘봄학교 프로그램 개인위탁 외부강사 모집 공고",
+   "url": "https://office.jbedu.kr/jbgse/M01040301/view/7013051.do",
+   "seen": "2026-12-10",
    "deadline": null,
    "deadline_source": "text",
-   "note": "",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
    "summary": {},
-   "alive": true
+   "alive": false
   },
   {
-   "id": "site:79682b6cf00ac35c",
-   "kind": "match",
+   "id": "site:fdb842a2dee23c19",
+   "kind": "unspecified",
    "region": "전북",
-   "source": "학산중학교",
-   "title": "2026학년도 기간제교원(수학,미술) 서류전형 합격자 발표 및 면접장소 공고",
-   "url": "https://school.jbedu.kr/haksan/M010301/view/6991607.do",
-   "seen": "2026-11-24",
+   "source": "익산교육지원청",
+   "title": "2027학년도 학생 예술동아리 강사 채용 공고",
+   "url": "https://office.jbedu.kr/jbise/M01040201/view/7012468.do",
+   "seen": "2026-12-10",
    "deadline": null,
    "deadline_source": "text",
-   "note": "",
-   "summary": {
-    "school": "학산중학교",
-    "kind": "사립",
-    "count": 1,
-    "deadline": null,
-    "line": "학산중학교(사립) · 미술 1명"
-   },
-   "alive": true
-  },
-  {
-   "id": "exam:1216143",
-   "kind": "exam",
-   "region": "전북",
-   "source": "중등임용시험 게시판",
-   "title": "2027학년도 전북특별자치도 중등학교교사, 보건･사서･전문상담·영양·특수(중등)교사 임용후보자 선정경쟁시험 제1차 시험 응시자 추가 유의사항 안내",
-   "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000043&menuCd=DOM_000000103004002000&orderBy=REGISTER_DATE:DESC&paging=ok&startPage=1&searchOperation=AND&categoryCode1=BB&dataSid=1216143",
-   "seen": "2026-11-24",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
    "summary": {},
-   "alive": true
-  },
-  {
-   "id": "site:12b9ce1fc7fd66d1",
-   "kind": "match",
-   "region": "전북",
-   "source": "장수교육지원청",
-   "title": "2026년 한국마사고등학교 기간제교원(승마) 채용공고",
-   "url": "https://office.jbedu.kr/jbjse/M010405/view/6992201.do",
-   "seen": "2026-11-24",
-   "deadline": "2026-11-26",
-   "deadline_source": "text",
-   "note": "첨부 「2026학년도 기간제교원(승마)교과 채용 공고(6차) (1).hwpx」에 미술",
-   "summary": {
-    "school": "한국마사고등학교",
-    "kind": "사립",
-    "count": null,
-    "deadline": "2026-11-26",
-    "line": "한국마사고등학교(사립) · ~11/26 접수"
-   },
-   "alive": true
+   "alive": false
   },
   {
    "id": "site:586522f4e452e061",
@@ -1256,6 +1188,20 @@
    "alive": false
   },
   {
+   "id": "site:75af61a8bb30a77e",
+   "kind": "exam",
+   "region": "충남",
+   "source": "충청남도교육청",
+   "title": "충남교육청, 중등교사 임용시험(제1차) 시험 장소 및 유의 사항 공고 2026.11.23",
+   "url": "http://news.cne.go.kr/news/view.do?s=news&m=0103&bbs_id=S2N1&bbs_seq=829828",
+   "seen": "2026-11-24",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "",
+   "summary": {},
+   "alive": false
+  },
+  {
    "id": "site:a73446f8f58c18a6",
    "kind": "unspecified",
    "region": "충남",
@@ -1295,6 +1241,60 @@
    "deadline_source": "text",
    "note": "글을 열지 못함(HTTP 404) — 직접 확인",
    "summary": {},
+   "alive": false
+  },
+  {
+   "id": "site:79682b6cf00ac35c",
+   "kind": "match",
+   "region": "전북",
+   "source": "학산중학교",
+   "title": "2026학년도 기간제교원(수학,미술) 서류전형 합격자 발표 및 면접장소 공고",
+   "url": "https://school.jbedu.kr/haksan/M010301/view/6991607.do",
+   "seen": "2026-11-24",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "",
+   "summary": {
+    "school": "학산중학교",
+    "kind": "사립",
+    "count": 1,
+    "deadline": null,
+    "line": "학산중학교(사립) · 미술 1명"
+   },
+   "alive": false
+  },
+  {
+   "id": "exam:1216143",
+   "kind": "exam",
+   "region": "전북",
+   "source": "중등임용시험 게시판",
+   "title": "2027학년도 전북특별자치도 중등학교교사, 보건･사서･전문상담·영양·특수(중등)교사 임용후보자 선정경쟁시험 제1차 시험 응시자 추가 유의사항 안내",
+   "url": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000043&menuCd=DOM_000000103004002000&orderBy=REGISTER_DATE:DESC&paging=ok&startPage=1&searchOperation=AND&categoryCode1=BB&dataSid=1216143",
+   "seen": "2026-11-24",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "",
+   "summary": {},
+   "alive": false
+  },
+  {
+   "id": "site:12b9ce1fc7fd66d1",
+   "kind": "match",
+   "region": "전북",
+   "source": "장수교육지원청",
+   "title": "2026년 한국마사고등학교 기간제교원(승마) 채용공고",
+   "url": "https://office.jbedu.kr/jbjse/M010405/view/6992201.do",
+   "seen": "2026-11-24",
+   "deadline": "2026-11-26",
+   "deadline_source": "text",
+   "note": "첨부 「2026학년도 기간제교원(승마)교과 채용 공고(6차) (1).hwpx」에 미술",
+   "summary": {
+    "school": "한국마사고등학교",
+    "kind": "사립",
+    "count": null,
+    "deadline": "2026-11-26",
+    "line": "한국마사고등학교(사립) · ~11/26 접수"
+   },
    "alive": false
   },
   {
@@ -5211,14 +5211,14 @@
   "❌ 채용계획 사전공개: 주소 3개 모두 접속 실패(접속 안 됨)",
   "❌ 중등임용시험 게시판: 주소 2개 모두 접속 실패(접속 안 됨)",
   "❌ 고시/공고: 주소 2개 모두 접속 실패(접속 안 됨)",
-  "✅ 교육청·교육지원청 누리집: 34곳 중 20곳 확인 (채용 메뉴 16곳)",
-  "⏭ 사립 중·고 홈페이지: 오늘 이미 확인함"
+  "✅ 교육청·교육지원청 누리집: 34곳 중 12곳 확인 (채용 메뉴 8곳)",
+  "✅ 사립 중·고 홈페이지: 238곳 중 221곳 확인 (채용 메뉴 12곳)"
  ],
  "fails": {
-  "recruit": 40,
-  "preplan": 40,
-  "exam": 40,
-  "gosi": 40,
+  "recruit": 41,
+  "preplan": 41,
+  "exam": 41,
+  "gosi": 41,
   "office": 0,
   "school": 0
  }
