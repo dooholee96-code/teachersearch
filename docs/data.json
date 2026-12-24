@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:19+09:00",
+ "updated": "2026-12-24T12:05+09:00",
  "profile": "art",
  "title": "미술 티오",
  "icon": "🎨",
@@ -41,6 +41,60 @@
   "미술"
  ],
  "entries": [
+  {
+   "id": "site:3e01fa48457272f4",
+   "kind": "match",
+   "region": "전북",
+   "source": "전주교육지원청",
+   "title": "2027학년도 전주동중학교 기간제교원(미술, 사회, 수학) 채용공고(1차)",
+   "url": "https://office.jbedu.kr/jeonjuedu/M01050902/view/7026427.do",
+   "seen": "2026-12-24",
+   "deadline": "2026-12-29",
+   "deadline_source": "text",
+   "note": "",
+   "summary": {
+    "school": "전주동중학교",
+    "kind": "공립",
+    "count": 1,
+    "deadline": "2026-12-29",
+    "line": "전주동중학교(공립) · 미술 1명 · ~12/29 접수"
+   },
+   "alive": true
+  },
+  {
+   "id": "site:928eab5aaa498641",
+   "kind": "match",
+   "region": "전북",
+   "source": "정읍교육지원청",
+   "title": "2027학년도 글로벌학산고등학교 기간제교원 채용 공고",
+   "url": "https://office.jbedu.kr/jbjue/M01070501/view/7026617.do",
+   "seen": "2026-12-24",
+   "deadline": "2026-12-30",
+   "deadline_source": "text",
+   "note": "첨부 「2. 2027학년도 기간제교원 채용 공고.hwpx」에 미술",
+   "summary": {
+    "school": "글로벌학산고등학교",
+    "kind": "사립",
+    "count": null,
+    "deadline": "2026-12-30",
+    "line": "글로벌학산고등학교(사립) · ~12/30 접수"
+   },
+   "alive": true
+  },
+  {
+   "id": "site:229d9c2521efc41a",
+   "kind": "unspecified",
+   "region": "대전",
+   "source": "대전광역시교육청",
+   "title": "24 26.12 채용공고 2027학년도 자양드림 현악부 강사 채용 공고(바이올린, 첼로)",
+   "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3370485&lev=0&s=dje&menuID=030202",
+   "seen": "2026-12-24",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
   {
    "id": "site:f111a5b77b998601",
    "kind": "match",
@@ -5158,13 +5212,13 @@
   "❌ 중등임용시험 게시판: 주소 2개 모두 접속 실패(접속 안 됨)",
   "❌ 고시/공고: 주소 2개 모두 접속 실패(접속 안 됨)",
   "✅ 교육청·교육지원청 누리집: 34곳 중 20곳 확인 (채용 메뉴 16곳)",
-  "✅ 사립 중·고 홈페이지: 238곳 중 229곳 확인 (채용 메뉴 12곳)"
+  "⏭ 사립 중·고 홈페이지: 오늘 이미 확인함"
  ],
  "fails": {
-  "recruit": 39,
-  "preplan": 39,
-  "exam": 39,
-  "gosi": 39,
+  "recruit": 40,
+  "preplan": 40,
+  "exam": 40,
+  "gosi": 40,
   "office": 0,
   "school": 0
  }

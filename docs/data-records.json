@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:31+09:00",
+ "updated": "2026-12-24T12:10+09:00",
  "profile": "records",
  "title": "기록연구사 티오",
  "icon": "📋",
@@ -7243,11 +7243,11 @@
   "✅ 교육청·교육지원청 누리집: 34곳 중 20곳 확인 (채용 메뉴 16곳)"
  ],
  "fails": {
-  "recruit": 39,
-  "preplan": 39,
-  "govexam": 39,
-  "pubexam": 39,
-  "gosi": 39,
+  "recruit": 40,
+  "preplan": 40,
+  "govexam": 40,
+  "pubexam": 40,
+  "gosi": 40,
   "office": 0
  }
 }

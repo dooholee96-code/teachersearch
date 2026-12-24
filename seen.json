@@ -922,6 +922,9 @@
    "1175672"
   ],
   "school": [
+   "3e01fa48457272f4",
+   "928eab5aaa498641",
+   "229d9c2521efc41a",
    "2dde6aa21610cad3",
    "f111a5b77b998601",
    "c1bad12d43ca2ac9",
@@ -1419,10 +1422,10 @@
   ]
  },
  "fails": {
-  "recruit": 39,
-  "preplan": 39,
-  "exam": 39,
-  "gosi": 39,
+  "recruit": 40,
+  "preplan": 40,
+  "exam": 40,
+  "gosi": 40,
   "office": 0,
   "school": 0
  },
@@ -6486,6 +6489,57 @@
     "deadline": "2028-02-29",
     "line": "이일여자고등학교(사립) · 미술 1명 · ~02/29 접수"
    }
+  },
+  {
+   "id": "site:3e01fa48457272f4",
+   "kind": "match",
+   "region": "전북",
+   "source": "전주교육지원청",
+   "title": "2027학년도 전주동중학교 기간제교원(미술, 사회, 수학) 채용공고(1차)",
+   "url": "https://office.jbedu.kr/jeonjuedu/M01050902/view/7026427.do",
+   "seen": "2026-12-24",
+   "deadline": "2026-12-29",
+   "deadline_source": "text",
+   "note": "",
+   "summary": {
+    "school": "전주동중학교",
+    "kind": "공립",
+    "count": 1,
+    "deadline": "2026-12-29",
+    "line": "전주동중학교(공립) · 미술 1명 · ~12/29 접수"
+   }
+  },
+  {
+   "id": "site:928eab5aaa498641",
+   "kind": "match",
+   "region": "전북",
+   "source": "정읍교육지원청",
+   "title": "2027학년도 글로벌학산고등학교 기간제교원 채용 공고",
+   "url": "https://office.jbedu.kr/jbjue/M01070501/view/7026617.do",
+   "seen": "2026-12-24",
+   "deadline": "2026-12-30",
+   "deadline_source": "text",
+   "note": "첨부 「2. 2027학년도 기간제교원 채용 공고.hwpx」에 미술",
+   "summary": {
+    "school": "글로벌학산고등학교",
+    "kind": "사립",
+    "count": null,
+    "deadline": "2026-12-30",
+    "line": "글로벌학산고등학교(사립) · ~12/30 접수"
+   }
+  },
+  {
+   "id": "site:229d9c2521efc41a",
+   "kind": "unspecified",
+   "region": "대전",
+   "source": "대전광역시교육청",
+   "title": "24 26.12 채용공고 2027학년도 자양드림 현악부 강사 채용 공고(바이올린, 첼로)",
+   "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3370485&lev=0&s=dje&menuID=030202",
+   "seen": "2026-12-24",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {}
   }
  ],
  "schools": {
