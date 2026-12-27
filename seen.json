@@ -1431,10 +1431,10 @@
   ]
  },
  "fails": {
-  "recruit": 45,
-  "preplan": 45,
-  "exam": 45,
-  "gosi": 45,
+  "recruit": 46,
+  "preplan": 46,
+  "exam": 46,
+  "gosi": 46,
   "office": 0,
   "school": 0
  },
