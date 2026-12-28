@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:43+09:00",
+ "updated": "2026-12-29T06:45+09:00",
  "profile": "art",
  "title": "미술 티오",
  "icon": "🎨",
@@ -41,6 +41,20 @@
   "미술"
  ],
  "entries": [
+  {
+   "id": "site:67913b9eb0a618db",
+   "kind": "unspecified",
+   "region": "충남",
+   "source": "천안교육지원청",
+   "title": "계약제 채용공고 [신계초병설유]2026 놀이안심인력 위촉 공고 2026-12-28",
+   "url": "https://www.cncae.go.kr/main/board/view.do?baNo=2&boNo=63001842",
+   "seen": "2026-12-29",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
   {
    "id": "site:4974875b493363c5",
    "kind": "match",
@@ -592,76 +606,6 @@
    "alive": true
   },
   {
-   "id": "site:f229b36cab636024",
-   "kind": "unspecified",
-   "region": "전북",
-   "source": "전주교육지원청",
-   "title": "2027학년도 동아리활동 강사 추가모집 재공고",
-   "url": "https://office.jbedu.kr/jeonjuedu/M01050902/view/7015350.do",
-   "seen": "2026-12-14",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
-   "summary": {},
-   "alive": true
-  },
-  {
-   "id": "site:d3580a593e77c733",
-   "kind": "unspecified",
-   "region": "전북",
-   "source": "군산교육지원청",
-   "title": "[군산학생교육문화관] 2027년도 교육프로그램 수영강사 모집 공고",
-   "url": "https://office.jbedu.kr/jbgse/M01040301/view/7016162.do",
-   "seen": "2026-12-14",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
-   "summary": {},
-   "alive": true
-  },
-  {
-   "id": "site:998fdfcb337d8f93",
-   "kind": "unspecified",
-   "region": "전북",
-   "source": "익산교육지원청",
-   "title": "2027. 전북특별자치도교육청유아교육진흥원 정원 외 기간제교사 채용 공고",
-   "url": "https://office.jbedu.kr/jbise/M01040201/view/7015872.do",
-   "seen": "2026-12-14",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
-   "summary": {},
-   "alive": true
-  },
-  {
-   "id": "site:c1468ca51435ea87",
-   "kind": "unspecified",
-   "region": "전북",
-   "source": "부안교육지원청",
-   "title": "2027년 부안 청소년오케스트라 지도강사 모집 공고",
-   "url": "https://office.jbedu.kr/jbbae/M010701/view/7016534.do",
-   "seen": "2026-12-14",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
-   "summary": {},
-   "alive": true
-  },
-  {
-   "id": "site:db0e23f2f19640d6",
-   "kind": "unspecified",
-   "region": "대전",
-   "source": "대전광역시교육청",
-   "title": "14 26.12 채용공고 2027학년도 스포츠강사 선발 공고",
-   "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3369683&lev=0&s=dje&menuID=030202",
-   "seen": "2026-12-14",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
-   "summary": {},
-   "alive": true
-  },
-  {
    "id": "site:675f548fee3d3ce2",
    "kind": "match",
    "region": "대전",
@@ -848,6 +792,76 @@
     "line": "하였고(공립) · ~12/02 접수"
    },
    "alive": true
+  },
+  {
+   "id": "site:f229b36cab636024",
+   "kind": "unspecified",
+   "region": "전북",
+   "source": "전주교육지원청",
+   "title": "2027학년도 동아리활동 강사 추가모집 재공고",
+   "url": "https://office.jbedu.kr/jeonjuedu/M01050902/view/7015350.do",
+   "seen": "2026-12-14",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": false
+  },
+  {
+   "id": "site:d3580a593e77c733",
+   "kind": "unspecified",
+   "region": "전북",
+   "source": "군산교육지원청",
+   "title": "[군산학생교육문화관] 2027년도 교육프로그램 수영강사 모집 공고",
+   "url": "https://office.jbedu.kr/jbgse/M01040301/view/7016162.do",
+   "seen": "2026-12-14",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": false
+  },
+  {
+   "id": "site:998fdfcb337d8f93",
+   "kind": "unspecified",
+   "region": "전북",
+   "source": "익산교육지원청",
+   "title": "2027. 전북특별자치도교육청유아교육진흥원 정원 외 기간제교사 채용 공고",
+   "url": "https://office.jbedu.kr/jbise/M01040201/view/7015872.do",
+   "seen": "2026-12-14",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": false
+  },
+  {
+   "id": "site:c1468ca51435ea87",
+   "kind": "unspecified",
+   "region": "전북",
+   "source": "부안교육지원청",
+   "title": "2027년 부안 청소년오케스트라 지도강사 모집 공고",
+   "url": "https://office.jbedu.kr/jbbae/M010701/view/7016534.do",
+   "seen": "2026-12-14",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": false
+  },
+  {
+   "id": "site:db0e23f2f19640d6",
+   "kind": "unspecified",
+   "region": "대전",
+   "source": "대전광역시교육청",
+   "title": "14 26.12 채용공고 2027학년도 스포츠강사 선발 공고",
+   "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3369683&lev=0&s=dje&menuID=030202",
+   "seen": "2026-12-14",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": false
   },
   {
    "id": "site:76f2028735d1a7d2",
@@ -5369,14 +5383,14 @@
   "❌ 채용계획 사전공개: 주소 3개 모두 접속 실패(접속 안 됨)",
   "❌ 중등임용시험 게시판: 주소 2개 모두 접속 실패(접속 안 됨)",
   "❌ 고시/공고: 주소 2개 모두 접속 실패(접속 안 됨)",
-  "✅ 교육청·교육지원청 누리집: 34곳 중 20곳 확인 (채용 메뉴 16곳)",
-  "✅ 사립 중·고 홈페이지: 238곳 중 230곳 확인 (채용 메뉴 12곳)"
+  "✅ 교육청·교육지원청 누리집: 34곳 중 25곳 확인 (채용 메뉴 19곳)",
+  "✅ 사립 중·고 홈페이지: 238곳 중 220곳 확인 (채용 메뉴 12곳)"
  ],
  "fails": {
-  "recruit": 48,
-  "preplan": 48,
-  "exam": 48,
-  "gosi": 48,
+  "recruit": 49,
+  "preplan": 49,
+  "exam": 49,
+  "gosi": 49,
   "office": 0,
   "school": 0
  }
