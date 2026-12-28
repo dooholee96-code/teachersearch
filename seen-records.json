@@ -2110,11 +2110,11 @@
   ]
  },
  "fails": {
-  "recruit": 47,
-  "preplan": 47,
-  "govexam": 47,
-  "pubexam": 47,
-  "gosi": 47,
+  "recruit": 48,
+  "preplan": 48,
+  "govexam": 48,
+  "pubexam": 48,
+  "gosi": 48,
   "office": 0
  },
  "schools_scanned": [
@@ -2154,6 +2154,7 @@
   "office:www.djsbe.go.kr/ssc/home/main.do"
  ],
  "office_ok": [
+  "office:office.jbedu.kr/gce",
   "office:office.jbedu.kr/jbbae",
   "office:office.jbedu.kr/jbgje",
   "office:office.jbedu.kr/jbgse",
@@ -2167,6 +2168,7 @@
   "office:office.jbedu.kr/jbsce",
   "office:office.jbedu.kr/jbwje",
   "office:office.jbedu.kr/jeonjuedu",
+  "office:www.cne.go.kr",
   "office:www.djdbe.go.kr/home/main.do",
   "office:www.djdbe.go.kr/ssc/home/main.do",
   "office:www.dje.go.kr/main.do",
