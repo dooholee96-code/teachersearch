@@ -922,6 +922,7 @@
    "1175672"
   ],
   "school": [
+   "5d88dcfc51a691a3",
    "67913b9eb0a618db",
    "4974875b493363c5",
    "ab2441cd5c2fb765",
@@ -1434,10 +1435,10 @@
   ]
  },
  "fails": {
-  "recruit": 49,
-  "preplan": 49,
-  "exam": 49,
-  "gosi": 49,
+  "recruit": 50,
+  "preplan": 50,
+  "exam": 50,
+  "gosi": 50,
   "office": 0,
   "school": 0
  },
@@ -1716,7 +1717,6 @@
   "office:www.djsbe.go.kr/ssc/home/main.do"
  ],
  "office_ok": [
-  "office:office.jbedu.kr/gce",
   "office:office.jbedu.kr/jbbae",
   "office:office.jbedu.kr/jbgje",
   "office:office.jbedu.kr/jbgse",
@@ -1729,18 +1729,7 @@
   "office:office.jbedu.kr/jbnwe",
   "office:office.jbedu.kr/jbsce",
   "office:office.jbedu.kr/jbwje",
-  "office:office.jbedu.kr/jeonjuedu",
-  "office:www.cnbre.go.kr",
-  "office:www.cncae.go.kr",
-  "office:www.cne.go.kr",
-  "office:www.cnhsed.go.kr",
-  "office:www.cnnse.go.kr",
-  "office:www.cnsce.go.kr",
-  "office:www.djdbe.go.kr/home/main.do",
-  "office:www.djdbe.go.kr/ssc/home/main.do",
-  "office:www.dje.go.kr/main.do",
-  "office:www.djsbe.go.kr/home/main.do",
-  "office:www.djsbe.go.kr/ssc/home/main.do"
+  "office:www.cne.go.kr"
  ],
  "office_summary_sent": "2026-10-09",
  "started": "2026-10-09T03:04:24.615989+09:00",
@@ -6718,6 +6707,25 @@
    "deadline_source": "text",
    "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
    "summary": {}
+  },
+  {
+   "id": "site:5d88dcfc51a691a3",
+   "kind": "match",
+   "region": "전북",
+   "source": "남원교육지원청",
+   "title": "2027학년도 남원제일고 기간제교사 채용 공고(수정)",
+   "url": "https://office.jbedu.kr/jbnwe/M010504/view/7030017.do",
+   "seen": "2026-12-29",
+   "deadline": "2027-01-11",
+   "deadline_source": "text",
+   "note": "첨부 「2027학년도남원제일고기간제교원채용공고.hwpx」에 미술",
+   "summary": {
+    "school": "남원제일고",
+    "kind": "사립",
+    "count": 1,
+    "deadline": "2027-01-11",
+    "line": "남원제일고(사립) · 미술 1명 · ~01/11 접수"
+   }
   }
  ],
  "schools": {
