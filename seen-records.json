@@ -907,6 +907,8 @@
    "1175672"
   ],
   "school": [
+   "d4e2ba70ac51085c",
+   "44970a89b37c7de9",
    "9fb3b92c49143544",
    "0ed5091c1de5a225",
    "de98cd998e7d4d95",
@@ -2117,11 +2119,11 @@
   ]
  },
  "fails": {
-  "recruit": 50,
-  "preplan": 50,
-  "govexam": 50,
-  "pubexam": 50,
-  "gosi": 50,
+  "recruit": 51,
+  "preplan": 51,
+  "govexam": 51,
+  "pubexam": 51,
+  "gosi": 51,
   "office": 0
  },
  "schools_scanned": [
@@ -2174,7 +2176,12 @@
   "office:office.jbedu.kr/jbnwe",
   "office:office.jbedu.kr/jbsce",
   "office:office.jbedu.kr/jbwje",
-  "office:www.cne.go.kr"
+  "office:www.cne.go.kr",
+  "office:www.djdbe.go.kr/home/main.do",
+  "office:www.djdbe.go.kr/ssc/home/main.do",
+  "office:www.dje.go.kr/main.do",
+  "office:www.djsbe.go.kr/home/main.do",
+  "office:www.djsbe.go.kr/ssc/home/main.do"
  ],
  "office_summary_sent": "2026-10-09",
  "started": "2026-10-09T11:33:24.687747+09:00",
@@ -8884,5 +8891,5 @@
    }
   }
  ],
- "last_error_alert": "2026-12-29T06:55:41.558076+09:00"
+ "last_error_alert": "2026-12-30T04:25:06.311052+09:00"
 }
