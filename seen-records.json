@@ -907,6 +907,9 @@
    "1175672"
   ],
   "school": [
+   "46c5f51c43fcbd6d",
+   "371affe4b572a556",
+   "45f403e5d9ce650e",
    "d4e2ba70ac51085c",
    "44970a89b37c7de9",
    "9fb3b92c49143544",
@@ -2119,11 +2122,11 @@
   ]
  },
  "fails": {
-  "recruit": 51,
-  "preplan": 51,
-  "govexam": 51,
-  "pubexam": 51,
-  "gosi": 51,
+  "recruit": 52,
+  "preplan": 52,
+  "govexam": 52,
+  "pubexam": 52,
+  "gosi": 52,
   "office": 0
  },
  "schools_scanned": [
