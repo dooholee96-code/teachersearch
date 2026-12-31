@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:21+09:00",
+ "updated": "2026-12-31T12:30+09:00",
  "profile": "art",
  "title": "미술 티오",
  "icon": "🎨",
@@ -41,6 +41,164 @@
   "미술"
  ],
  "entries": [
+  {
+   "id": "site:cb551c7027b7fa4c",
+   "kind": "unspecified",
+   "region": "전북",
+   "source": "군산영광여자고등학교",
+   "title": "2027학년도 학교법인영광학원 중등학교 교사 2,3차 실증수업 및 심층면접계획 공고",
+   "url": "https://school.jbedu.kr/higlory/M010605/view/7031680",
+   "seen": "2026-12-31",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
+  {
+   "id": "site:1d9cf6a4a7c65b20",
+   "kind": "unspecified",
+   "region": "전북",
+   "source": "전주기전여자고등학교",
+   "title": "2027학년도 신규교사 임용후보자 2차 전형 안내 공고",
+   "url": "https://school.jbedu.kr/kijun/M010401/view/7032011.do",
+   "seen": "2026-12-31",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
+  {
+   "id": "site:97c60ca3c72a6bf8",
+   "kind": "unspecified",
+   "region": "전북",
+   "source": "전주중앙여자고등학교",
+   "title": "2027 인애학원 신규교사 2차전형 계획공고",
+   "url": "https://school.jbedu.kr/jungang/M010301/view/7031366.do",
+   "seen": "2026-12-31",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부 「학습자 중심 활동공간」를 읽지 못함 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
+  {
+   "id": "site:48fb5d844ab28e71",
+   "kind": "match",
+   "region": "전북",
+   "source": "군산중앙중학교",
+   "title": "2027학년도 학교법인 광동학원 중등학교 교사 임용후보자 선정경쟁시험 제 1차 시험 합격자",
+   "url": "https://school.jbedu.kr/kunsanja/M010301/view/7032078",
+   "seen": "2026-12-31",
+   "deadline": "2027-01-04",
+   "deadline_source": "text",
+   "note": "첨부 「5. 2,3차 전형 공고.hwpx」에 미술",
+   "summary": {
+    "school": "군산중앙중학교",
+    "kind": "사립",
+    "count": null,
+    "deadline": "2027-01-04",
+    "line": "군산중앙중학교(사립) · ~01/04 접수"
+   },
+   "alive": true
+  },
+  {
+   "id": "site:b38ee7f421fe0fba",
+   "kind": "match",
+   "region": "전북",
+   "source": "군산중앙중학교",
+   "title": "2027학년도 학교법인 광동학원 중등학교 교사 임용후보자 선정경쟁시험 제 1차 시험 합격자",
+   "url": "https://school.jbedu.kr/kunsanja/M01030603/view/7032085",
+   "seen": "2026-12-31",
+   "deadline": "2027-01-04",
+   "deadline_source": "text",
+   "note": "첨부 「5. 2,3차 전형 공고.hwpx」에 미술",
+   "summary": {
+    "school": "군산중앙중학교",
+    "kind": "사립",
+    "count": null,
+    "deadline": "2027-01-04",
+    "line": "군산중앙중학교(사립) · ~01/04 접수"
+   },
+   "alive": true
+  },
+  {
+   "id": "site:0b42bbd5bd9628b2",
+   "kind": "unspecified",
+   "region": "전북",
+   "source": "용북중학교",
+   "title": "2027학년도 춘강학원 신규교사 제1차 시험 합격자 제출서류 제출처 변경 공고",
+   "url": "https://school.jbedu.kr/yongbuk-m/M010401/view/7032681",
+   "seen": "2026-12-31",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "과목이 적혀 있지 않음 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
+  {
+   "id": "site:e941475f3d967e63",
+   "kind": "match",
+   "region": "전북",
+   "source": "전주기전중학교",
+   "title": "2027학년도 교사 임용후보자 선정경쟁시험 전형 일정 공고(2차,3차)",
+   "url": "https://school.jbedu.kr/kijeon/M010401/view/7032441.do",
+   "seen": "2026-12-31",
+   "deadline": "2027-01-12",
+   "deadline_source": "text",
+   "note": "첨부 「2027 교사 임용후보자 선정경쟁시험 전형 일정 공고문(공고2026-22호).hwpx」에 미술",
+   "summary": {
+    "school": "전주기전중학교",
+    "kind": "사립",
+    "count": null,
+    "deadline": "2027-01-12",
+    "line": "전주기전중학교(사립) · ~01/12 접수"
+   },
+   "alive": true
+  },
+  {
+   "id": "site:f4a8de8cc381709a",
+   "kind": "unspecified",
+   "region": "대전",
+   "source": "계룡디지텍고등학교",
+   "title": "2027학년도 학교법인 계룡학원 중등학교교사 임용후보자 선정경쟁시험 1차시험 합격자 확인 및 2차시험 계획 공고",
+   "url": "https://krdhs.djsch.kr/boardCnts/view.do?m=0201&boardID=63637&boardSeq=9899222&lev=0&action=view",
+   "seen": "2026-12-31",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
+  {
+   "id": "site:effd50e05884d91f",
+   "kind": "unspecified",
+   "region": "대전",
+   "source": "대전동산고등학교",
+   "title": "2027학년도 학교법인 행촌학원 중등학교교사 임용후보자 1차시험 합격자 및 2차 시험 공고",
+   "url": "https://djdongsanhs.djsch.kr/boardCnts/view.do?m=0201&boardID=49877&boardSeq=9899214&lev=0&action=view",
+   "seen": "2026-12-31",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
+  {
+   "id": "site:c918df6e46b42e72",
+   "kind": "unspecified",
+   "region": "대전",
+   "source": "대전동산중학교",
+   "title": "2027학년도 학교법인 행촌학원 중등학교교사 임용후보자 1차시험 합격자 및 2차 시험 공고",
+   "url": "https://djdongsanms.djsch.kr/boardCnts/view.do?m=0204&boardID=49933&boardSeq=9899215&lev=0&action=view",
+   "seen": "2026-12-31",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
   {
    "id": "site:5e9f9032953a418e",
    "kind": "unspecified",
@@ -1344,34 +1502,6 @@
    "alive": true
   },
   {
-   "id": "site:33d74a0bab295f4d",
-   "kind": "unspecified",
-   "region": "전북",
-   "source": "군산교육지원청",
-   "title": "2027학년도 온동네 겨울채움 개인위탁 외부강사 공고",
-   "url": "https://office.jbedu.kr/jbgse/M01040301/view/7018044.do",
-   "seen": "2026-12-16",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
-   "summary": {},
-   "alive": true
-  },
-  {
-   "id": "site:c5dcadd1ff737b00",
-   "kind": "unspecified",
-   "region": "충남",
-   "source": "천안교육지원청",
-   "title": "2027학년도 현악합주반 외부강사 채용 공고(천안월봉중)",
-   "url": "https://www.cncae.go.kr/main/board/view.do?boNo=63001614&baNo=2",
-   "seen": "2026-12-16",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
-   "summary": {},
-   "alive": true
-  },
-  {
    "id": "site:675f548fee3d3ce2",
    "kind": "match",
    "region": "대전",
@@ -1540,24 +1670,32 @@
    "alive": true
   },
   {
-   "id": "site:563aea2986e6a1f9",
-   "kind": "match",
+   "id": "site:33d74a0bab295f4d",
+   "kind": "unspecified",
    "region": "전북",
-   "source": "정읍교육지원청",
-   "title": "2026. 정원내 기간제교원(동신초) 채용 2차 공고",
-   "url": "https://office.jbedu.kr/jbjue/M01070501/view/6999040.do",
-   "seen": "2026-11-30",
-   "deadline": "2026-12-02",
+   "source": "군산교육지원청",
+   "title": "2027학년도 온동네 겨울채움 개인위탁 외부강사 공고",
+   "url": "https://office.jbedu.kr/jbgse/M01040301/view/7018044.do",
+   "seen": "2026-12-16",
+   "deadline": null,
    "deadline_source": "text",
-   "note": "첨부 「2026. 관내학교 기간제교원(동신초) 채용 2차 공고문.hwpx」에 미술",
-   "summary": {
-    "school": "하였고",
-    "kind": "공립",
-    "count": null,
-    "deadline": "2026-12-02",
-    "line": "하였고(공립) · ~12/02 접수"
-   },
-   "alive": true
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": false
+  },
+  {
+   "id": "site:c5dcadd1ff737b00",
+   "kind": "unspecified",
+   "region": "충남",
+   "source": "천안교육지원청",
+   "title": "2027학년도 현악합주반 외부강사 채용 공고(천안월봉중)",
+   "url": "https://www.cncae.go.kr/main/board/view.do?boNo=63001614&baNo=2",
+   "seen": "2026-12-16",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": false
   },
   {
    "id": "site:8d20e936c109c893",
@@ -1991,6 +2129,26 @@
    "deadline_source": "text",
    "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
    "summary": {},
+   "alive": false
+  },
+  {
+   "id": "site:563aea2986e6a1f9",
+   "kind": "match",
+   "region": "전북",
+   "source": "정읍교육지원청",
+   "title": "2026. 정원내 기간제교원(동신초) 채용 2차 공고",
+   "url": "https://office.jbedu.kr/jbjue/M01070501/view/6999040.do",
+   "seen": "2026-11-30",
+   "deadline": "2026-12-02",
+   "deadline_source": "text",
+   "note": "첨부 「2026. 관내학교 기간제교원(동신초) 채용 2차 공고문.hwpx」에 미술",
+   "summary": {
+    "school": "하였고",
+    "kind": "공립",
+    "count": null,
+    "deadline": "2026-12-02",
+    "line": "하였고(공립) · ~12/02 접수"
+   },
    "alive": false
   },
   {
@@ -6178,13 +6336,13 @@
   "❌ 중등임용시험 게시판: 주소 2개 모두 접속 실패(접속 안 됨)",
   "❌ 고시/공고: 주소 2개 모두 접속 실패(접속 안 됨)",
   "✅ 교육청·교육지원청 누리집: 34곳 중 19곳 확인 (채용 메뉴 15곳)",
-  "⏭ 사립 중·고 홈페이지: 오늘 이미 확인함"
+  "✅ 사립 중·고 홈페이지: 238곳 중 220곳 확인 (채용 메뉴 11곳)"
  ],
  "fails": {
-  "recruit": 52,
-  "preplan": 52,
-  "exam": 52,
-  "gosi": 52,
+  "recruit": 53,
+  "preplan": 53,
+  "exam": 53,
+  "gosi": 53,
   "office": 0,
   "school": 0
  }

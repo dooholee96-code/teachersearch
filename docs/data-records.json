@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:26+09:00",
+ "updated": "2026-12-31T12:44+09:00",
  "profile": "records",
  "title": "기록연구사 티오",
  "icon": "📋",
@@ -442,26 +442,6 @@
    "alive": true
   },
   {
-   "id": "site:e7781745e9adcc9d",
-   "kind": "match",
-   "region": "대전",
-   "source": "대전광역시교육청",
-   "title": "30 26.11 채용공고 2026학년도 유성중학교 기간제 교육공무직원(조리실무사) 채용 공고 자세한 내용은 첨부파일을 확인하여 주시기 바랍니다.",
-   "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3368163&lev=0&s=dje&menuID=030202",
-   "seen": "2026-11-30",
-   "deadline": "2027-02-28",
-   "deadline_source": "text",
-   "note": "첨부 「2026학년도 기간제 교육공무직원(조리실무사) 채용 공고.hwpx」에 기록관리",
-   "summary": {
-    "school": "유성중학교",
-    "kind": "공립",
-    "count": null,
-    "deadline": "2027-02-28",
-    "line": "유성중학교(공립) · ~02/28 접수"
-   },
-   "alive": true
-  },
-  {
    "id": "site:75776d79448377e4",
    "kind": "unspecified",
    "region": "충남",
@@ -543,6 +523,26 @@
    "deadline_source": "text",
    "note": "글을 열지 못함(HTTP 404) — 직접 확인",
    "summary": {},
+   "alive": false
+  },
+  {
+   "id": "site:e7781745e9adcc9d",
+   "kind": "match",
+   "region": "대전",
+   "source": "대전광역시교육청",
+   "title": "30 26.11 채용공고 2026학년도 유성중학교 기간제 교육공무직원(조리실무사) 채용 공고 자세한 내용은 첨부파일을 확인하여 주시기 바랍니다.",
+   "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3368163&lev=0&s=dje&menuID=030202",
+   "seen": "2026-11-30",
+   "deadline": "2027-02-28",
+   "deadline_source": "text",
+   "note": "첨부 「2026학년도 기간제 교육공무직원(조리실무사) 채용 공고.hwpx」에 기록관리",
+   "summary": {
+    "school": "유성중학교",
+    "kind": "공립",
+    "count": null,
+    "deadline": "2027-02-28",
+    "line": "유성중학교(공립) · ~02/28 접수"
+   },
    "alive": false
   },
   {
@@ -7255,11 +7255,11 @@
   "✅ 교육청·교육지원청 누리집: 34곳 중 19곳 확인 (채용 메뉴 15곳)"
  ],
  "fails": {
-  "recruit": 52,
-  "preplan": 52,
-  "govexam": 52,
-  "pubexam": 52,
-  "gosi": 52,
+  "recruit": 53,
+  "preplan": 53,
+  "govexam": 53,
+  "pubexam": 53,
+  "gosi": 53,
   "office": 0
  }
 }
