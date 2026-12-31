@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:30+09:00",
+ "updated": "2027-01-01T04:09+09:00",
  "profile": "art",
  "title": "미술 티오",
  "icon": "🎨",
@@ -41,6 +41,68 @@
   "미술"
  ],
  "entries": [
+  {
+   "id": "site:125118afe8b969b0",
+   "kind": "match",
+   "region": "전북",
+   "source": "완주교육지원청",
+   "title": "2027학년도 전주예술중학교 기간제교사 채용공고[1차]",
+   "url": "https://office.jbedu.kr/jbwje/M01040601/view/7033337.do",
+   "seen": "2027-01-01",
+   "deadline": "2027-01-11",
+   "deadline_source": "text",
+   "note": "첨부 「2027_전주예술중기간제교원채용공고.hwpx」에 미술",
+   "summary": {
+    "school": "전주예술중학교",
+    "kind": "사립",
+    "count": null,
+    "deadline": "2027-01-11",
+    "line": "전주예술중학교(사립) · ~01/11 접수"
+   },
+   "alive": true
+  },
+  {
+   "id": "site:52bac538ef015210",
+   "kind": "unspecified",
+   "region": "전북",
+   "source": "남원국악예술고등학교",
+   "title": "2027학년도 (2차) 실기지도 강사 선정 및 초빙",
+   "url": "https://school.jbedu.kr/nwit/M010501/view/7033031",
+   "seen": "2027-01-01",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
+  {
+   "id": "site:4f636586b3d1e1c2",
+   "kind": "unspecified",
+   "region": "전북",
+   "source": "배영고등학교",
+   "title": "2027학년도 정읍배영학원 교사 임용후보자 선정경쟁시험 제 2차ㆍ제3차 시험 공고",
+   "url": "https://school.jbedu.kr/baeyoung-h/M010501/view/7031121.do",
+   "seen": "2027-01-01",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
+  {
+   "id": "site:e9080faba46b4e1a",
+   "kind": "unspecified",
+   "region": "전북",
+   "source": "배영고등학교",
+   "title": "2027학년도 정읍배영학원 교사 임용후보자 선정경쟁시험 1차합격자 제출서류 안내 공고",
+   "url": "https://school.jbedu.kr/baeyoung-h/M010501/view/7031111.do",
+   "seen": "2027-01-01",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "첨부 「제출서류서식.hwpx」를 읽지 못함 — 직접 확인",
+   "summary": {},
+   "alive": true
+  },
   {
    "id": "site:cb551c7027b7fa4c",
    "kind": "unspecified",
@@ -1602,74 +1664,6 @@
    "alive": true
   },
   {
-   "id": "site:2d98a818868a766d",
-   "kind": "match",
-   "region": "전북",
-   "source": "익산교육지원청",
-   "title": "2027년 익산학생교육문화관 교육 프로그램 지도강사 공개 모집 공고",
-   "url": "https://office.jbedu.kr/jbise/M01040201/view/7002657.do",
-   "seen": "2026-12-01",
-   "deadline": "2027-01-08",
-   "deadline_source": "text",
-   "note": "첨부 「2027년 익산학생교육문화관 교육 프로그램 지도강사 공개 모집 공고문.HWPX」에 미술",
-   "summary": {
-    "school": "익히고",
-    "kind": "공립",
-    "count": 30,
-    "deadline": "2027-01-08",
-    "line": "익히고(공립) · 미술 30명 · ~01/08 접수"
-   },
-   "alive": true
-  },
-  {
-   "id": "site:0d02d6545890005c",
-   "kind": "match",
-   "region": "전북",
-   "source": "정읍교육지원청",
-   "title": "2026. 정읍북초 늘봄학교 프로그램 외부강사 모집 공고(미술)",
-   "url": "https://office.jbedu.kr/jbjue/M01070501/view/7001462.do",
-   "seen": "2026-12-01",
-   "deadline": "2026-12-09",
-   "deadline_source": "text",
-   "note": "",
-   "summary": {
-    "school": "제출하고",
-    "kind": "공립",
-    "count": 1,
-    "deadline": "2026-12-09",
-    "line": "제출하고(공립) · 미술 1명 · ~12/09 접수"
-   },
-   "alive": true
-  },
-  {
-   "id": "site:752faa9c076aa738",
-   "kind": "exam",
-   "region": "충남",
-   "source": "충청남도교육청",
-   "title": "2027학년도 중등교사 임용시험(국·사립위탁 포함) 한국사능력검정시험 소명대상자 공고",
-   "url": "https://www.cne.go.kr/boardCnts/view.do?boardID=47&boardSeq=2379489&lev=0&searchType=null&statusYN=W&page=1&s=cne&m=021201&opType=N",
-   "seen": "2026-12-01",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "",
-   "summary": {},
-   "alive": true
-  },
-  {
-   "id": "site:56416e4be986d8a5",
-   "kind": "exam",
-   "region": "충남",
-   "source": "충청남도교육청",
-   "title": "2027학년도 중등교사 임용시험(국·사립위탁 포함) 한국사능력검정시험 소명대상자 공고",
-   "url": "https://www.cne.go.kr/boardCnts/view.do?boardID=47&boardSeq=2379489&lev=0&searchType=null&statusYN=W&page=1&s=cne&m=021202&opType=N",
-   "seen": "2026-12-01",
-   "deadline": null,
-   "deadline_source": "text",
-   "note": "",
-   "summary": {},
-   "alive": true
-  },
-  {
    "id": "site:33d74a0bab295f4d",
    "kind": "unspecified",
    "region": "전북",
@@ -2114,6 +2108,74 @@
    "deadline": null,
    "deadline_source": "text",
    "note": "첨부에서 과목을 찾지 못함 — 직접 확인",
+   "summary": {},
+   "alive": false
+  },
+  {
+   "id": "site:2d98a818868a766d",
+   "kind": "match",
+   "region": "전북",
+   "source": "익산교육지원청",
+   "title": "2027년 익산학생교육문화관 교육 프로그램 지도강사 공개 모집 공고",
+   "url": "https://office.jbedu.kr/jbise/M01040201/view/7002657.do",
+   "seen": "2026-12-01",
+   "deadline": "2027-01-08",
+   "deadline_source": "text",
+   "note": "첨부 「2027년 익산학생교육문화관 교육 프로그램 지도강사 공개 모집 공고문.HWPX」에 미술",
+   "summary": {
+    "school": "익히고",
+    "kind": "공립",
+    "count": 30,
+    "deadline": "2027-01-08",
+    "line": "익히고(공립) · 미술 30명 · ~01/08 접수"
+   },
+   "alive": false
+  },
+  {
+   "id": "site:0d02d6545890005c",
+   "kind": "match",
+   "region": "전북",
+   "source": "정읍교육지원청",
+   "title": "2026. 정읍북초 늘봄학교 프로그램 외부강사 모집 공고(미술)",
+   "url": "https://office.jbedu.kr/jbjue/M01070501/view/7001462.do",
+   "seen": "2026-12-01",
+   "deadline": "2026-12-09",
+   "deadline_source": "text",
+   "note": "",
+   "summary": {
+    "school": "제출하고",
+    "kind": "공립",
+    "count": 1,
+    "deadline": "2026-12-09",
+    "line": "제출하고(공립) · 미술 1명 · ~12/09 접수"
+   },
+   "alive": false
+  },
+  {
+   "id": "site:752faa9c076aa738",
+   "kind": "exam",
+   "region": "충남",
+   "source": "충청남도교육청",
+   "title": "2027학년도 중등교사 임용시험(국·사립위탁 포함) 한국사능력검정시험 소명대상자 공고",
+   "url": "https://www.cne.go.kr/boardCnts/view.do?boardID=47&boardSeq=2379489&lev=0&searchType=null&statusYN=W&page=1&s=cne&m=021201&opType=N",
+   "seen": "2026-12-01",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "",
+   "summary": {},
+   "alive": false
+  },
+  {
+   "id": "site:56416e4be986d8a5",
+   "kind": "exam",
+   "region": "충남",
+   "source": "충청남도교육청",
+   "title": "2027학년도 중등교사 임용시험(국·사립위탁 포함) 한국사능력검정시험 소명대상자 공고",
+   "url": "https://www.cne.go.kr/boardCnts/view.do?boardID=47&boardSeq=2379489&lev=0&searchType=null&statusYN=W&page=1&s=cne&m=021202&opType=N",
+   "seen": "2026-12-01",
+   "deadline": null,
+   "deadline_source": "text",
+   "note": "",
    "summary": {},
    "alive": false
   },
@@ -6336,14 +6398,14 @@
   "❌ 중등임용시험 게시판: 주소 2개 모두 접속 실패(접속 안 됨)",
   "❌ 고시/공고: 주소 2개 모두 접속 실패(접속 안 됨)",
   "✅ 교육청·교육지원청 누리집: 34곳 중 19곳 확인 (채용 메뉴 15곳)",
-  "✅ 사립 중·고 홈페이지: 238곳 중 220곳 확인 (채용 메뉴 11곳)"
+  "❌ 사립 중·고 홈페이지: 238곳 중 163곳 확인 (채용 메뉴 5곳) — 시간 부족으로 21곳 건너뜀"
  ],
  "fails": {
-  "recruit": 53,
-  "preplan": 53,
-  "exam": 53,
-  "gosi": 53,
+  "recruit": 54,
+  "preplan": 54,
+  "exam": 54,
+  "gosi": 54,
   "office": 0,
-  "school": 0
+  "school": 1
  }
 }

@@ -2124,11 +2124,11 @@
   ]
  },
  "fails": {
-  "recruit": 53,
-  "preplan": 53,
-  "govexam": 53,
-  "pubexam": 53,
-  "gosi": 53,
+  "recruit": 54,
+  "preplan": 54,
+  "govexam": 54,
+  "pubexam": 54,
+  "gosi": 54,
   "office": 0
  },
  "schools_scanned": [
@@ -8896,5 +8896,5 @@
    }
   }
  ],
- "last_error_alert": "2026-12-31T12:44:38.794054+09:00"
+ "last_error_alert": "2027-01-01T04:28:44.322425+09:00"
 }
